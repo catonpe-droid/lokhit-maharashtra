@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-11-28 04:00:23",
+  "snapshotAt": "2026-11-28 18:23:21",
   "generatedOn": "2026-11-28",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 231,
+    "organizations": 233,
     "districtsWithRegistrations": 28,
     "districtsTotal": 36,
-    "workers": 3676,
-    "villages": 16392,
+    "workers": 3717,
+    "villages": 16432,
     "verified": 0
   },
   "districts": [
@@ -84,17 +84,17 @@
     },
     {
       "name": "बीड",
-      "count": 14,
-      "workers": 228,
-      "villages": 498,
+      "count": 15,
+      "workers": 263,
+      "villages": 518,
       "verified": 0,
       "activities": {
         "water": 13,
         "livestock": 11,
         "survey": 7,
         "scheme": 4,
-        "awareness": 9,
-        "relief": 9,
+        "awareness": 10,
+        "relief": 10,
         "livelihood": 3,
         "community": 2
       }
@@ -186,17 +186,17 @@
     },
     {
       "name": "गडचिरोली",
-      "count": 5,
-      "workers": 92,
-      "villages": 675,
+      "count": 6,
+      "workers": 98,
+      "villages": 695,
       "verified": 0,
       "activities": {
         "water": 3,
-        "livestock": 3,
-        "survey": 3,
+        "livestock": 4,
+        "survey": 4,
         "scheme": 2,
-        "awareness": 4,
-        "relief": 3,
+        "awareness": 5,
+        "relief": 4,
         "livelihood": 1,
         "community": 1
       }
@@ -636,12 +636,12 @@
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 116
+      "count": 117
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 123
+      "count": 124
     },
     {
       "key": "scheme",
@@ -651,12 +651,12 @@
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 116
+      "count": 118
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 78
+      "count": 80
     },
     {
       "key": "livelihood",
@@ -697,11 +697,15 @@
     {
       "date": "2026-11-27",
       "count": 6
+    },
+    {
+      "date": "2026-11-28",
+      "count": 2
     }
   ],
   "quality": {
-    "notYetVerified": 231,
+    "notYetVerified": 233,
     "noMatchedCapacityCategory": 16,
-    "taggedCapacity": 215
+    "taggedCapacity": 217
   }
 }
