@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-11-28 18:23:21",
-  "generatedOn": "2026-11-28",
+  "snapshotAt": "2026-11-29 02:07:46",
+  "generatedOn": "2026-11-29",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 233,
+    "organizations": 235,
     "districtsWithRegistrations": 28,
     "districtsTotal": 36,
-    "workers": 3717,
-    "villages": 16432,
+    "workers": 3734,
+    "villages": 16511,
     "verified": 0
   },
   "districts": [
     {
       "name": "अहिल्यानगर",
-      "count": 3,
-      "workers": 37,
-      "villages": 290,
+      "count": 4,
+      "workers": 47,
+      "villages": 315,
       "verified": 0,
       "activities": {
         "water": 2,
-        "livestock": 2,
-        "survey": 2,
+        "livestock": 3,
+        "survey": 3,
         "scheme": 2,
         "awareness": 1,
         "relief": 1,
@@ -152,17 +152,17 @@
     },
     {
       "name": "धाराशिव",
-      "count": 27,
-      "workers": 442,
-      "villages": 1652,
+      "count": 28,
+      "workers": 449,
+      "villages": 1706,
       "verified": 0,
       "activities": {
         "water": 15,
         "livestock": 21,
         "survey": 20,
-        "scheme": 6,
-        "awareness": 8,
-        "relief": 6,
+        "scheme": 7,
+        "awareness": 9,
+        "relief": 7,
         "livelihood": 4,
         "community": 2
       }
@@ -636,27 +636,27 @@
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 117
+      "count": 118
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 124
+      "count": 125
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 56
+      "count": 57
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 118
+      "count": 119
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 80
+      "count": 81
     },
     {
       "key": "livelihood",
@@ -700,12 +700,12 @@
     },
     {
       "date": "2026-11-28",
-      "count": 2
+      "count": 4
     }
   ],
   "quality": {
-    "notYetVerified": 233,
+    "notYetVerified": 235,
     "noMatchedCapacityCategory": 16,
-    "taggedCapacity": 217
+    "taggedCapacity": 219
   }
 }
