@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-11-30 14:32:09",
-  "count": 245,
+  "snapshotAt": "2026-11-30 16:46:46",
+  "count": 246,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -2206,6 +2206,15 @@
       "name": "Nehru Yuva Mandal Jalgaon",
       "taluka": "Jalgaon - Amalner, Jalgaon, Dharangaon, Parola, Erondal, Bhusawal, Jamner, Pachora",
       "registration": "MA/14594/JALGAON",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00246",
+      "date": "2026-11-30 16:46:46",
+      "district": "अमरावती",
+      "name": "अन्नपूर्णा फाउंडेशन",
+      "taluka": "वरूड,मोर्शी,",
+      "registration": "-",
       "status": "प्राप्त"
     }
   ]
