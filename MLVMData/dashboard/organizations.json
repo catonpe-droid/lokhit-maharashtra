@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-11-29 22:48:10",
-  "count": 243,
+  "snapshotAt": "2026-11-30 14:32:09",
+  "count": 245,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -2188,6 +2188,24 @@
       "name": "जनविकास सामाजिक संस्था जेकटेवाडी तालुका परंडा जिल्हा धाराशिव",
       "taluka": "परंडा वाशी भुम",
       "registration": "F-0013179(0SM)",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00244",
+      "date": "2026-11-30 10:46:09",
+      "district": "यवतमाळ",
+      "name": "संत कबीर क़िडा शिक्षण व ग्रामीण विकास बहुउद्देशीय संस्था यवतमाळ",
+      "taluka": "यवतमाळ जिल्ह्यातील कंळब.यवतमाळ..बाभुळगाव. अमरावती जिल्ह्यातील धामणगाव रेल्वे व चांदुररेलवे",
+      "registration": "318/2006 ऐफ 10372",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00245",
+      "date": "2026-11-30 14:32:09",
+      "district": "जळगाव",
+      "name": "Nehru Yuva Mandal Jalgaon",
+      "taluka": "Jalgaon - Amalner, Jalgaon, Dharangaon, Parola, Erondal, Bhusawal, Jamner, Pachora",
+      "registration": "MA/14594/JALGAON",
       "status": "प्राप्त"
     }
   ]
