@@ -165,7 +165,8 @@ def ld_head(title,desc,canonical,image=None,kind='website',published=None,modifi
  extension=urllib.parse.urlsplit(preview).path.rsplit('.',1)[-1].lower()
  image_mimes={'jpg':'image/jpeg','jpeg':'image/jpeg','png':'image/png','webp':'image/webp'}
  if extension in image_mimes:tags.append(f'<meta property="og:image:type" content="{image_mimes[extension]}">')
- if re.search(r'/anna-birthday-social-[0-9a-f]{12}\.jpg
+ if pathlib.PurePosixPath(urllib.parse.urlsplit(preview).path).name.startswith('anna-birthday-social-') and extension=='jpg':
+  tags.extend(['<meta property="og:image:width" content="1200">','<meta property="og:image:height" content="630">'])
  if kind=='article':tags+= [f'<meta property="article:published_time" content="{E(published)}">',f'<meta property="article:modified_time" content="{E(modified or published)}">']
  return '\n'.join(tags)
 def shell(content,title,desc,path='',image=None,kind='website',published=None,modified=None,active=''):
