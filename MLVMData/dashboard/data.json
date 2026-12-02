@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-11-30 21:31:54",
-  "generatedOn": "2026-11-30",
+  "snapshotAt": "2026-12-02 09:01:00",
+  "generatedOn": "2026-12-02",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 246,
+    "organizations": 248,
     "districtsWithRegistrations": 28,
     "districtsTotal": 36,
-    "workers": 3988,
-    "villages": 18062,
+    "workers": 4001,
+    "villages": 18107,
     "verified": 0
   },
   "districts": [
@@ -118,16 +118,16 @@
     },
     {
       "name": "बुलढाणा",
-      "count": 7,
-      "workers": 90,
-      "villages": 251,
+      "count": 8,
+      "workers": 93,
+      "villages": 271,
       "verified": 0,
       "activities": {
-        "water": 7,
-        "livestock": 2,
+        "water": 8,
+        "livestock": 3,
         "survey": 3,
         "scheme": 1,
-        "awareness": 6,
+        "awareness": 7,
         "relief": 0,
         "livelihood": 1,
         "community": 0
@@ -356,17 +356,17 @@
     },
     {
       "name": "नांदेड",
-      "count": 25,
-      "workers": 303,
-      "villages": 1374,
+      "count": 26,
+      "workers": 313,
+      "villages": 1399,
       "verified": 0,
       "activities": {
-        "water": 15,
-        "livestock": 11,
-        "survey": 12,
-        "scheme": 5,
+        "water": 16,
+        "livestock": 12,
+        "survey": 13,
+        "scheme": 6,
         "awareness": 8,
-        "relief": 7,
+        "relief": 8,
         "livelihood": 2,
         "community": 1
       }
@@ -631,32 +631,32 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 149
+      "count": 151
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 125
+      "count": 127
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 133
+      "count": 134
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 62
+      "count": 63
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 125
+      "count": 126
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 83
+      "count": 84
     },
     {
       "key": "livelihood",
@@ -709,11 +709,15 @@
     {
       "date": "2026-11-30",
       "count": 3
+    },
+    {
+      "date": "2026-12-01",
+      "count": 2
     }
   ],
   "quality": {
-    "notYetVerified": 246,
+    "notYetVerified": 248,
     "noMatchedCapacityCategory": 16,
-    "taggedCapacity": 230
+    "taggedCapacity": 232
   }
 }
