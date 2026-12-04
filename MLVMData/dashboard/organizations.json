@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-04 13:53:26",
-  "count": 249,
+  "snapshotAt": "2026-12-04 22:25:43",
+  "count": 266,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -2236,12 +2236,165 @@
       "status": "प्राप्त"
     },
     {
-      "id": "MLVM-26-00249",
-      "date": "2026-12-04 13:53:26",
+      "id": "MLVM-26-00250",
+      "date": "2026-12-04 14:05:13",
+      "district": "लातूर",
+      "name": "वसंत भारती बहुउद्देशीय सामाजिक संस्था",
+      "taluka": "निलंगा ,औसा ,",
+      "registration": "F-0015109(OSM)",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00251",
+      "date": "2026-12-04 16:04:32",
+      "district": "गडचिरोली",
+      "name": "आरोग्य प्रबोधिनी",
+      "taluka": "आरमोरी,देसाईगंज",
+      "registration": "नोंदणी क्रमांक : MAH/128/2002/GADCHIROLI",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00252",
+      "date": "2026-12-04 16:41:42",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "दीक्षाभूमी महिला विकास मंडळ",
+      "taluka": "गंगापूर",
+      "registration": "",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00253",
+      "date": "2026-12-04 17:00:47",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "जिजामाता बहुउद्देशीय विकास संस्था वाळूज",
+      "taluka": "गंगापूर",
+      "registration": "F.12314",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00254",
+      "date": "2026-12-04 17:18:53",
+      "district": "गडचिरोली",
+      "name": "आयकॉन बहुद्देशीय संस्था",
+      "taluka": "गडचिरोली, चामोर्शी, धानोरा, वडासा, आरमोरी",
+      "registration": "CDP/0000010",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00255",
+      "date": "2026-12-04 17:24:28",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "कैलास पाटील बहुद्देशीय संस्था लोणी खृर्द",
+      "taluka": "छ संभाजी नगर",
+      "registration": "F 21909,(A)",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00256",
+      "date": "2026-12-04 17:44:04",
+      "district": "नांदेड",
+      "name": "Tukaram Suryawanshi Bahuddeshiiya Sevabhavi Sanstha Gonar TQ kandhar Dist Nanded",
+      "taluka": "नांदेड",
+      "registration": "",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00257",
+      "date": "2026-12-04 18:12:28",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "न्यू वैभव मागासवर्गीय औद्योगिक उत्पादक सहकारी संस्था म.",
+      "taluka": "गंगापूर",
+      "registration": "रजि. नं 955/ 2011",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00258",
+      "date": "2026-12-04 18:30:11",
+      "district": "गडचिरोली",
+      "name": "महात्मा फुले आदिवासी शिक्षण संस्था आरमोरी जिल्हा गडचिरोली",
+      "taluka": "महाराष्ट्र राज्य",
+      "registration": "एफ 3091. जि गडचिरोली",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00259",
+      "date": "2026-12-04 19:24:25",
+      "district": "अकोला",
+      "name": "दीप बहुउद्देशीय शिक्षण संस्था अकोट",
+      "taluka": "तालुका अकोट",
+      "registration": "महा रजी नंबर ९३४/२०१० एफ न १४४८२/११",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00260",
+      "date": "2026-12-04 19:31:49",
+      "district": "जालना",
+      "name": "आदर्श फाऊंडेशन",
+      "taluka": "भोकरदन",
+      "registration": "जालना 0000068/2019",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00261",
+      "date": "2026-12-04 20:00:10",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "Jijamata bahuudeshiye vikas sanstha",
+      "taluka": "Gangapur Vaijapur",
+      "registration": "F12314",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00262",
+      "date": "2026-12-04 20:17:26",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "सहयोगी नी महिला मंडल",
+      "taluka": "कन्नड",
+      "registration": "5442",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00263",
+      "date": "2026-12-04 20:25:03",
+      "district": "जालना",
+      "name": "डॉ. बाबासाहेब आंबेडकर सेवाभावी संस्था, गुंज, जालना.",
+      "taluka": "जालना, घनसावंगी, बदनापूर, अंबड,",
+      "registration": "एफ-12270",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00264",
+      "date": "2026-12-04 20:25:57",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "सहयोगिनि महिला मंडळ",
+      "taluka": "कन्नड",
+      "registration": "नो. क्रमांक 5442",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00265",
+      "date": "2026-12-04 21:13:12",
+      "district": "गडचिरोली",
+      "name": "क्रांती ज्योती सावित्री बाई फुले मंडळ Aratatondi Ta.kurkheda DIIS-Gadchirolli",
+      "taluka": "Kurkheda, korchi, wadsa",
+      "registration": "एफ- 3895",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00266",
+      "date": "2026-12-04 22:16:21",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "Mai bahuudeshiye vikas sanstha",
+      "taluka": "Gangapur Vaijapur",
+      "registration": "Yes",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00267",
+      "date": "2026-12-04 22:25:43",
       "district": "धाराशिव",
-      "name": "sfgdshdshdfjdhgjfghj",
-      "taluka": "dghdfh",
-      "registration": "gshfgjfjfdfjd",
+      "name": "लोकप्रबोधन विविध कलागुणांदर्शन कलामंच आहे",
+      "taluka": "तुळजापूर",
+      "registration": "F4662",
       "status": "प्राप्त"
     }
   ]
