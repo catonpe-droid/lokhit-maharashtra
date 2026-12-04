@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-02 09:01:00",
-  "generatedOn": "2026-12-02",
+  "snapshotAt": "2026-12-04 19:20:05",
+  "generatedOn": "2026-12-04",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 248,
+    "organizations": 257,
     "districtsWithRegistrations": 28,
     "districtsTotal": 36,
-    "workers": 4001,
-    "villages": 18107,
+    "workers": 4173,
+    "villages": 18528,
     "verified": 0
   },
   "districts": [
@@ -67,17 +67,17 @@
     },
     {
       "name": "छत्रपती संभाजीनगर",
-      "count": 29,
-      "workers": 365,
-      "villages": 1871,
+      "count": 33,
+      "workers": 444,
+      "villages": 1948,
       "verified": 0,
       "activities": {
-        "water": 16,
-        "livestock": 11,
-        "survey": 11,
-        "scheme": 4,
-        "awareness": 13,
-        "relief": 7,
+        "water": 17,
+        "livestock": 12,
+        "survey": 13,
+        "scheme": 5,
+        "awareness": 15,
+        "relief": 8,
         "livelihood": 2,
         "community": 5
       }
@@ -186,16 +186,16 @@
     },
     {
       "name": "गडचिरोली",
-      "count": 6,
-      "workers": 98,
-      "villages": 695,
+      "count": 9,
+      "workers": 184,
+      "villages": 1016,
       "verified": 0,
       "activities": {
         "water": 3,
-        "livestock": 4,
-        "survey": 4,
+        "livestock": 5,
+        "survey": 7,
         "scheme": 2,
-        "awareness": 5,
+        "awareness": 6,
         "relief": 4,
         "livelihood": 1,
         "community": 1
@@ -288,19 +288,19 @@
     },
     {
       "name": "लातूर",
-      "count": 24,
-      "workers": 267,
-      "villages": 2898,
+      "count": 25,
+      "workers": 269,
+      "villages": 2908,
       "verified": 0,
       "activities": {
-        "water": 17,
-        "livestock": 14,
-        "survey": 13,
+        "water": 18,
+        "livestock": 15,
+        "survey": 14,
         "scheme": 12,
-        "awareness": 13,
+        "awareness": 14,
         "relief": 11,
-        "livelihood": 5,
-        "community": 2
+        "livelihood": 6,
+        "community": 3
       }
     },
     {
@@ -356,17 +356,17 @@
     },
     {
       "name": "नांदेड",
-      "count": 26,
-      "workers": 313,
-      "villages": 1399,
+      "count": 27,
+      "workers": 318,
+      "villages": 1412,
       "verified": 0,
       "activities": {
-        "water": 16,
-        "livestock": 12,
-        "survey": 13,
-        "scheme": 6,
-        "awareness": 8,
-        "relief": 8,
+        "water": 17,
+        "livestock": 13,
+        "survey": 14,
+        "scheme": 7,
+        "awareness": 9,
+        "relief": 9,
         "livelihood": 2,
         "community": 1
       }
@@ -631,42 +631,42 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 151
+      "count": 154
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 127
+      "count": 131
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 134
+      "count": 141
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 63
+      "count": 65
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 126
+      "count": 131
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 84
+      "count": 86
     },
     {
       "key": "livelihood",
       "label": "शेती व उपजीविका",
-      "count": 34
+      "count": 35
     },
     {
       "key": "community",
       "label": "समुदाय व सामाजिक आधार",
-      "count": 24
+      "count": 25
     }
   ],
   "dates": [
@@ -713,11 +713,15 @@
     {
       "date": "2026-12-01",
       "count": 2
+    },
+    {
+      "date": "2026-12-04",
+      "count": 9
     }
   ],
   "quality": {
-    "notYetVerified": 248,
+    "notYetVerified": 257,
     "noMatchedCapacityCategory": 16,
-    "taggedCapacity": 232
+    "taggedCapacity": 241
   }
 }
