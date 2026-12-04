@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-01 16:06:51",
-  "count": 248,
+  "snapshotAt": "2026-12-04 13:53:26",
+  "count": 249,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -2233,6 +2233,15 @@
       "name": "कै.लक्ष्मीबाई कोंडीबा आगलावे",
       "taluka": "बिलोली",
       "registration": "नांदेड",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00249",
+      "date": "2026-12-04 13:53:26",
+      "district": "धाराशिव",
+      "name": "sfgdshdshdfjdhgjfghj",
+      "taluka": "dghdfh",
+      "registration": "gshfgjfjfdfjd",
       "status": "प्राप्त"
     }
   ]
