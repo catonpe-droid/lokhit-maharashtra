@@ -5,7 +5,7 @@
 <section id="dashboard" hidden><h2>संमतीपत्र डॅशबोर्ड</h2><div class="stats" id="stats"></div><div class="row"><input id="filterText" placeholder="संस्था / जिल्हा / MLVM क्रमांक"><select id="filter"><option value="all">सर्व संस्था</option><option value="yes">संमतीपत्र प्राप्त</option><option value="no">बाकी</option></select><button id="refresh" class="alt">Refresh</button><button id="export" class="alt">CSV / Excel</button></div><p id="dashNote" class="muted"></p><div class="table"><table><thead><tr><th>संस्था</th><th>जिल्हा / तालुका</th><th>स्थिती</th><th>पत्र</th></tr></thead><tbody id="rows"></tbody></table></div></section></main><footer>MLVM • संमतीपत्रे सुरक्षितपणे साठवली जातात.</footer><dialog id="dialog"><div class="row"><strong id="dialogTitle"></strong><button id="close" class="alt">बंद करा</button></div><div id="dialogBody"></div></dialog>
 <script>
 'use strict';
-const API='https://anikfin.com/MLVMConsent/api.php',$=id=>document.getElementById(id),show=(id,on=true)=>$(id).hidden=!on;
+const API='https://paryayorg.in/MLVMConsent/api.php',$=id=>document.getElementById(id),show=(id,on=true)=>$(id).hidden=!on;
 let org=null,token='',status=null,files=[],rows=[],previews=[],busy=false,viewUrl='';
 function node(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}
 function button(text,fn){const b=node('button',text,'alt');b.type='button';b.onclick=fn;return b}
