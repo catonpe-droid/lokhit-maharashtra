@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-05 23:04:08",
-  "count": 310,
+  "snapshotAt": "2026-12-06 08:48:52",
+  "count": 314,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -2791,6 +2791,42 @@
       "name": "चंद्रलेखा बहुउद्देशीय संस्था नागपूर",
       "taluka": "मौदा",
       "registration": "F-0039212(NGP)",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00312",
+      "date": "2026-12-06 06:53:22",
+      "district": "धाराशिव",
+      "name": "संत तुकाराम सामाजिक संस्था बाभळगाव ता तुळजापूर जि धाराशिव",
+      "taluka": "तुळजापूर,लोहारा",
+      "registration": "रजि नं 0053/2024,एफ 0013839(OSM)",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00313",
+      "date": "2026-12-06 07:59:28",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "Navjivan bahuddeshiy gramin sevabhavi sanstha pishor tq kannad dist Chatrapati sambhaji nagar",
+      "taluka": "Kannad, fulambri, khultabad",
+      "registration": "Maha.385/09date 25/05/2009",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00314",
+      "date": "2026-12-06 08:26:45",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "मराठवाडा व्हीजन सेवाभावी संस्था",
+      "taluka": "वैजापूर",
+      "registration": "एफ 22831",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00315",
+      "date": "2026-12-06 08:48:52",
+      "district": "नांदेड",
+      "name": "यशवंत सेवा भावी संस्था पानभोसी ता कंधार जि नांदेड",
+      "taluka": "कंधार",
+      "registration": "महा/490/2000",
       "status": "प्राप्त"
     }
   ]
