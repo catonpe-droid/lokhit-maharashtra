@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-06 17:41:56",
-  "count": 344,
+  "snapshotAt": "2026-12-06 23:33:12",
+  "count": 356,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -3097,6 +3097,114 @@
       "name": "विजेता मल्टीपर्पज फाउंडेशन",
       "taluka": "बुलडाणा,चिखली,मेहकर,मोताळा",
       "registration": "70/2022,F/19226",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00346",
+      "date": "2026-12-06 18:59:57",
+      "district": "लातूर",
+      "name": "Yeshwant bhuudesy gram Vikas mandal kasral ta udgir dist latur",
+      "taluka": "Maharastra latur",
+      "registration": "Maha 15383 2006",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00347",
+      "date": "2026-12-06 19:17:00",
+      "district": "बुलढाणा",
+      "name": "संकल्प मल्टीपर्पज फाउंडेशन शेगांव जिल्हा बुलढाणा",
+      "taluka": "शेगांव,जळगाव जामोद,संग्रामपूर खामगाव",
+      "registration": "संकल्प मल्टीपर्पज फाउंडेशन शेगांव जिल्हा बुलढाणा",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00348",
+      "date": "2026-12-06 19:26:21",
+      "district": "नांदेड",
+      "name": "शांताई बहुउद्देशीय सेवाभावी संस्था",
+      "taluka": "हदगाव हिमायतनगर",
+      "registration": "F-20540",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00349",
+      "date": "2026-12-06 19:33:20",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "Jagnyala disha bahu uddeshiy sanstha",
+      "taluka": "Gangapur",
+      "registration": "",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00350",
+      "date": "2026-12-06 20:51:17",
+      "district": "अकोला",
+      "name": "श्री, शिव बहुउद्देशिय शिक्षण प्रसारक संस्था",
+      "taluka": "बार्शिटाकळी जि. अकोला",
+      "registration": "महा. 239/2022 एफ 20937",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00351",
+      "date": "2026-12-06 22:00:01",
+      "district": "जालना",
+      "name": "सावित्रीबाई फुले शिक्षण क्रीडा सेवाभावी संस्था",
+      "taluka": "जाफराबाद... अकोला डोनगाव देवळेगव्हाण गाडेगव्हाण सातेफळ शिराळा नांदखेडा पापड किनी डोणगाव पोखरी निवडुंगा",
+      "registration": "",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00352",
+      "date": "2026-12-06 22:11:05",
+      "district": "बुलढाणा",
+      "name": "श्री गजानन महाराज संस्थान शेंदला",
+      "taluka": "मेहकर",
+      "registration": "ई 735/2019 बुलढाणा",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00353",
+      "date": "2026-12-06 22:43:57",
+      "district": "यवतमाळ",
+      "name": "विकासगंगा समाजसेवी संस्था",
+      "taluka": "यवतमाळ, नांदेड, हिंगोली , वर्धा, चंद्रपूर अहिल्यानगर, नाशिक",
+      "registration": "F–3583/1996 यवतमाळ",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00354",
+      "date": "2026-12-06 22:44:37",
+      "district": "बुलढाणा",
+      "name": "लक्ष्मी बहुदेशिय महिला मंडळ",
+      "taluka": "Buldhana,chikali",
+      "registration": "एफ - १०५६",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00355",
+      "date": "2026-12-06 22:57:38",
+      "district": "गडचिरोली",
+      "name": "Nav Jagruti Yuva Mandal, Yéoli",
+      "taluka": "Gadchiroli ,Chamorshi",
+      "registration": "F - 1797 Gad",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00356",
+      "date": "2026-12-06 23:17:23",
+      "district": "परभणी",
+      "name": "S.S.pratishthan",
+      "taluka": "Purna parbhani selu manwat gangakhed.palam",
+      "registration": "",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00357",
+      "date": "2026-12-06 23:33:12",
+      "district": "अकोला",
+      "name": "Abhinav Bahuudeshiy Sanstha Wadegaon",
+      "taluka": "Balapur",
+      "registration": "F-19063",
       "status": "प्राप्त"
     }
   ]
