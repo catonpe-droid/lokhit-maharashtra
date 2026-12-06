@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-06 22:58:49",
-  "generatedOn": "2026-12-06",
+  "snapshotAt": "2026-12-07 05:01:51",
+  "generatedOn": "2026-12-07",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 353,
+    "organizations": 356,
     "districtsWithRegistrations": 30,
     "districtsTotal": 36,
-    "workers": 5403,
-    "villages": 29317,
+    "workers": 5430,
+    "villages": 29467,
     "verified": 0
   },
   "districts": [
@@ -33,16 +33,16 @@
     },
     {
       "name": "अकोला",
-      "count": 3,
-      "workers": 16,
-      "villages": 42,
+      "count": 4,
+      "workers": 26,
+      "villages": 142,
       "verified": 0,
       "activities": {
         "water": 1,
         "livestock": 1,
         "survey": 3,
         "scheme": 2,
-        "awareness": 3,
+        "awareness": 4,
         "relief": 1,
         "livelihood": 0,
         "community": 0
@@ -186,9 +186,9 @@
     },
     {
       "name": "गडचिरोली",
-      "count": 11,
-      "workers": 226,
-      "villages": 1198,
+      "count": 12,
+      "workers": 233,
+      "villages": 1223,
       "verified": 0,
       "activities": {
         "water": 5,
@@ -424,14 +424,14 @@
     },
     {
       "name": "परभणी",
-      "count": 12,
-      "workers": 178,
-      "villages": 2317,
+      "count": 13,
+      "workers": 188,
+      "villages": 2342,
       "verified": 0,
       "activities": {
-        "water": 7,
-        "livestock": 7,
-        "survey": 6,
+        "water": 8,
+        "livestock": 8,
+        "survey": 7,
         "scheme": 2,
         "awareness": 5,
         "relief": 7,
@@ -631,17 +631,17 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 210
+      "count": 211
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 179
+      "count": 180
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 180
+      "count": 181
     },
     {
       "key": "scheme",
@@ -651,7 +651,7 @@
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 189
+      "count": 190
     },
     {
       "key": "relief",
@@ -724,12 +724,12 @@
     },
     {
       "date": "2026-12-06",
-      "count": 43
+      "count": 46
     }
   ],
   "quality": {
-    "notYetVerified": 353,
-    "noMatchedCapacityCategory": 26,
-    "taggedCapacity": 327
+    "notYetVerified": 356,
+    "noMatchedCapacityCategory": 27,
+    "taggedCapacity": 329
   }
 }
