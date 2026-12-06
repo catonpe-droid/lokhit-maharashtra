@@ -15,6 +15,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="../logo.svg">
 <link rel="stylesheet" href="./styles.css">
+<style>
+.metrics{grid-template-columns:repeat(6,minmax(0,1fr))}.warrior-metric{display:block;transition:transform .18s,border-color .18s;border-top:3px solid #a66e48}.warrior-metric:hover,.warrior-metric:focus-visible{transform:translateY(-3px);border-color:#a66e48;outline:none}.warrior-metric .metric-note{color:#8b5737;font-weight:700}.warrior-panel{margin:0 0 21px;scroll-margin-top:90px}.warrior-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:0 23px 14px}.warrior-stat{padding:14px;background:#f8fafb;border:1px solid #e3e9ec;border-radius:12px}.warrior-stat b{display:block;font-size:27px;color:#193641}.warrior-stat small{font-size:12px;color:#667680}.warrior-filters{display:flex;flex-wrap:wrap;gap:10px;padding:0 23px 14px}.warrior-filters input{min-width:170px;flex:1;border:1px solid #dfe6e9;border-radius:10px;padding:8px 12px}.warrior-note{font-size:12px;color:#667680;padding:10px 23px 18px}.warrior-table-wrap{overflow:auto;margin:0 23px 16px}.warrior-table-wrap table{width:100%;border-collapse:collapse}.warrior-table-wrap th,.warrior-table-wrap td{padding:10px;text-align:left;border-bottom:1px solid #e6ecee;white-space:normal}.warrior-table-wrap th{background:#f6f8f9}.warrior-table-wrap a{color:#742e39;font-weight:700}.warrior-title{padding:0 23px 9px;font-weight:800;color:#284350}.warrior-state{padding:0 23px 12px;color:#805a3a;font-size:13px;font-weight:700}@media(max-width:1350px){.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:620px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.warrior-stats{grid-template-columns:1fr 1fr;padding:0 14px 12px}.warrior-filters{padding:0 14px 12px}.warrior-table-wrap{margin:0 14px 12px}.warrior-title,.warrior-state,.warrior-note{padding-left:14px;padding-right:14px}}
+</style>
 </head>
 <body>
 <div class="app">
@@ -23,6 +26,7 @@
   <div class="side-section">मुख्य मेनू</div>
   <a class="nav-link" href="../Consent/">▤ संमतीपत्र सादर करा</a><a class="nav-link" href="../Consent/#dashboard">▤ संमतीपत्र डॅशबोर्ड</a><a class="nav-link active" href="#overview"><span class="nicon">▦</span> राज्य आढावा</a>
   <a class="nav-link" href="../districts/"><span class="nicon">▤</span> जिल्हानिहाय यादी व Excel</a>
+  <a class="nav-link" href="#warriors"><span class="nicon">♟</span> दुष्काळ योद्धा यादी</a>
   <a class="nav-link" href="#organizations"><span class="nicon">⌕</span> नोंदणीकृत संस्थांची यादी</a>
   <a class="nav-link" href="#mapSection"><span class="nicon">◇</span> जिल्हानिहाय नकाशा</a>
   <a class="nav-link" href="#activities"><span class="nicon">◉</span> संस्थांची क्षमता</a>
@@ -40,8 +44,10 @@
     <article class="metric"><div class="metric-top"><span>नोंदवलेले कार्यकर्ते</span><span class="metric-icon amber">♧</span></div><div class="metric-number" id="mWorkers">—</div><div class="metric-note">संस्थांनी नमूद केलेले मनुष्यबळ</div></article>
     <article class="metric"><div class="metric-top"><span>कार्यक्षेत्रातील गावसंख्या</span><span class="metric-icon green">▤</span></div><div class="metric-number" id="mVillages">—</div><div class="metric-note">संस्थांचे क्षेत्र मिळून; अद्वितीय गावे नाहीत</div></article>
     <article class="metric metric-estimate"><div class="metric-top"><span>अपेक्षित लाभार्थी लोकसंख्या</span><span class="metric-icon amber">♙</span></div><div class="metric-number" id="mBeneficiaries">—</div><div class="metric-note"><span class="estimate-pill">अंदाज</span> प्रति गाव ५०० व्यक्ती गृहीत; गावांची पुनरावृत्ती शक्य</div></article>
+    <a class="metric warrior-metric" href="#warriors"><div class="metric-top"><span>दुष्काळ योद्धा नोंदणी</span><span class="metric-icon amber" aria-hidden="true">♟</span></div><div class="metric-number" id="mWarriorApplications">19</div><div class="metric-note" id="mWarriorNote">प्राप्त अर्ज · यादी पाहा ↗</div></a>
    </section>
 
+   <section class="panel warrior-panel" id="warriors" aria-label="दुष्काळ योद्धा नोंदणी व सार्वजनिक संपर्क"><div class="directory-topline"></div><div class="panel-title-row"><div><div class="kicker">DROUGHT WARRIOR NETWORK</div><h3>दुष्काळ योद्धा — नोंदणी व संपर्क</h3><p>जिल्हानिहाय प्राप्त अर्ज आणि निवड झालेल्या, सार्वजनिक संपर्कास संमती दिलेल्या योद्ध्यांची माहिती.</p></div><a class="btn btn-outline" href="../Warrior/">+ नवीन नोंदणी</a></div><div class="warrior-stats"><div class="warrior-stat"><small>प्राप्त अर्ज</small><b id="dwTotal">19</b></div><div class="warrior-stat"><small>नोंदणी झालेले जिल्हे</small><b id="dwDistrictCount">9</b></div><div class="warrior-stat"><small>निवड झालेले योद्धे</small><b id="dwSelected">0</b></div></div><p class="warrior-state" id="dwState" role="status" aria-live="polite">६ डिसेंबर २०२६, सकाळी ११:२२ पर्यंत पडताळलेली आकडेवारी; Live स्रोत जोडणे बाकी.</p><div class="warrior-title">जिल्हानिहाय नोंदणी</div><div class="warrior-table-wrap"><table><thead><tr><th>जिल्हा</th><th>प्राप्त अर्ज</th><th>निवड झालेले</th></tr></thead><tbody id="dwDistrictRows"></tbody></table></div><div class="warrior-title">निवड झालेले दुष्काळ योद्धे — सार्वजनिक संपर्क</div><div class="warrior-filters"><select id="dwFilter" aria-label="जिल्हा निवडा"><option value="">सर्व जिल्हे</option></select><input id="dwSearch" type="search" placeholder="नाव, तालुका किंवा संस्था शोधा" aria-label="योद्धा शोधा"><button class="btn btn-outline" id="dwRefresh" type="button">⟳ अपडेट करा</button></div><div class="warrior-table-wrap"><table><thead><tr><th>कार्यकर्त्याचे नाव</th><th>जिल्हा</th><th>तालुका</th><th>संस्था</th><th>अधिकृत सार्वजनिक संपर्क</th></tr></thead><tbody id="dwRows"></tbody></table></div><p class="warrior-note">प्राप्त अर्ज म्हणजे अंतिम निवड नाही. सार्वजनिक संपर्कास स्पष्ट संमती आणि निवड झाल्यावरच कार्यकर्त्याचे नाव व अधिकृत संपर्क दिसेल.</p></section>
    <section class="panel directory-panel" id="organizations" aria-label="नोंदणीकृत संस्थांची यादी">
     <div class="directory-topline"></div>
     <div class="panel-title-row directory-heading">
@@ -87,4 +93,23 @@
 <script src="./live-config.js"></script>
 <script src="./dashboard.js" defer></script>
 <script src="./organizations.js" defer></script>
+<script>
+(()=>{'use strict';
+const PUBLIC_CSV=window.MLVM_WARRIOR_PUBLIC_CSV||''; // Only publish Warrior_Public, never the private master.
+const headers=['जिल्हा','स्थिती','सार्वजनिक नाव','तालुका','संस्था','अधिकृत सार्वजनिक संपर्क'];
+const snapshot={'अहिल्यानगर':1,'धाराशिव':4,'नांदेड':4,'लातूर':3,'जालना':2,'अकोला':1,'बीड':2,'बुलढाणा':1,'छत्रपती संभाजीनगर':1};
+let rows=Object.entries(snapshot).flatMap(([district,n])=>Array.from({length:n},()=>[district,'प्राप्त','','','','']));
+const el=id=>document.getElementById(id), num=n=>n.toLocaleString('en-IN'), selected=s=>/^(निवड झाली|निवड|निवडलेले|मंजूर)$/.test(String(s||'').trim());
+function parse(csv){let out=[],row=[],val='',quoted=false;for(let i=0;i<csv.length;i++){const c=csv[i];if(c==='"'){if(quoted&&csv[i+1]==='"'){val+='"';i++}else quoted=!quoted;}else if(c===','&&!quoted){row.push(val);val='';}else if((c==='\n'||c==='\r')&&!quoted){if(c==='\r'&&csv[i+1]==='\n')i++;row.push(val);out.push(row);row=[];val='';}else val+=c;}if(quoted)throw Error('Invalid CSV');if(row.length||val){row.push(val);out.push(row);}return out;}
+function td(tr,v){const x=document.createElement('td');x.textContent=v||'—';tr.append(x);return x;}
+function empty(body,n,message){const tr=document.createElement('tr'),x=td(tr,message);x.colSpan=n;body.append(tr)}
+function render(){const groups=new Map();for(const r of rows){const d=r[0]||'जिल्हा नमूद नाही';const g=groups.get(d)||[0,0];g[0]++;if(selected(r[1]))g[1]++;groups.set(d,g);}
+el('mWarriorApplications').textContent=num(rows.length);el('dwTotal').textContent=num(rows.length);el('dwDistrictCount').textContent=num(groups.size);el('dwSelected').textContent=num(rows.filter(r=>selected(r[1])).length);
+const body=el('dwDistrictRows');body.replaceChildren();for(const [d,g] of [...groups].sort((a,b)=>b[1][0]-a[1][0]||a[0].localeCompare(b[0],'mr'))){const tr=document.createElement('tr');td(tr,d);td(tr,num(g[0]));td(tr,num(g[1]));body.append(tr);}
+const f=el('dwFilter'),old=f.value;f.replaceChildren(new Option('सर्व जिल्हे',''));for(const d of [...groups.keys()].sort((a,b)=>a.localeCompare(b,'mr')))f.add(new Option(d,d));if(groups.has(old))f.value=old;renderList();}
+function renderList(){const body=el('dwRows');body.replaceChildren();const d=el('dwFilter').value,q=el('dwSearch').value.trim().toLowerCase();const list=rows.filter(r=>selected(r[1])&&r[2]&&(!d||r[0]===d)&&(!q||[r[2],r[3],r[4]].join(' ').toLowerCase().includes(q)));if(!list.length){empty(body,5,'सार्वजनिक संपर्कास संमती दिलेली निवड झालेल्या योद्ध्यांची यादी सध्या उपलब्ध नाही.');return;}for(const r of list){const tr=document.createElement('tr');td(tr,r[2]);td(tr,r[0]);td(tr,r[3]);td(tr,r[4]);const cell=td(tr,r[5]);const phone=String(r[5]||'').replace(/[\s()-]/g,'');if(/^(?:\+91)?[6-9]\d{9}$/.test(phone)){const a=document.createElement('a');a.href='tel:'+phone;a.textContent=r[5];cell.replaceChildren(a);}body.append(tr);}}
+let busy=false;async function refresh(){if(!PUBLIC_CSV){el('dwState').textContent='६ डिसेंबर २०२६, सकाळी ११:२२ पर्यंत पडताळलेली आकडेवारी; Live स्रोत जोडणे बाकी.';return;}if(busy)return;busy=true;try{const response=await fetch(PUBLIC_CSV,{cache:'no-store',credentials:'omit'});if(!response.ok)throw Error('Fetch');const data=parse((await response.text()).replace(/^\uFEFF/,''));if(!data.length||data[0].length!==headers.length||!headers.every((v,i)=>data[0][i].trim()===v))throw Error('Unsafe or unexpected schema');rows=data.slice(1).filter(r=>r.some(x=>x.trim())&&r.length<=headers.length).map(r=>headers.map((_,i)=>String(r[i]||'').trim()));render();el('dwState').textContent='अद्ययावत: '+new Date().toLocaleString('mr-IN',{timeZone:'Asia/Kolkata'})+' (प्रकाशित डेटा)';el('mWarriorNote').textContent='प्राप्त अर्ज · यादी पाहा ↗';}catch(e){el('dwState').textContent='Live डेटा मिळाला नाही; शेवटची उपलब्ध आकडेवारी दाखवली आहे.';}finally{busy=false;}}
+el('dwFilter').addEventListener('change',renderList);el('dwSearch').addEventListener('input',renderList);el('dwRefresh').addEventListener('click',refresh);el('refreshBtn').addEventListener('click',refresh);render();refresh();if(PUBLIC_CSV)setInterval(refresh,60000);
+})();
+</script>
 </body></html>
