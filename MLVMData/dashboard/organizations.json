@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-06 23:33:12",
-  "count": 356,
+  "snapshotAt": "2026-12-07 07:52:39",
+  "count": 362,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -3205,6 +3205,60 @@
       "name": "Abhinav Bahuudeshiy Sanstha Wadegaon",
       "taluka": "Balapur",
       "registration": "F-19063",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00358",
+      "date": "2026-12-07 05:52:41",
+      "district": "यवतमाळ",
+      "name": "सावली बहुद्देशीय संस्था कळंब",
+      "taluka": "कळंब",
+      "registration": "F- 20738",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00359",
+      "date": "2026-12-07 06:37:37",
+      "district": "हिंगोली",
+      "name": "Dnyanjyoti bahuddeshiy sevabhavi sanstha",
+      "taluka": "Kalamnuri",
+      "registration": "Maha221/13 F5375",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00360",
+      "date": "2026-12-07 06:39:01",
+      "district": "चंद्रपूर",
+      "name": "Sandesh prashikshan bahuuddesheey santha chandrapur",
+      "taluka": "मुल",
+      "registration": "Mh/32/2011(chandrapur)F-12005(Chandrapur)",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00361",
+      "date": "2026-12-07 07:03:13",
+      "district": "चंद्रपूर",
+      "name": "श्री रघुनाथ दादा फाउंडेशन",
+      "taluka": "पोंभुर्णा",
+      "registration": "",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00362",
+      "date": "2026-12-07 07:48:11",
+      "district": "भंडारा",
+      "name": "Hitenju Sanstha",
+      "taluka": "Bhandara, tumsar, sakoli, mohadi, pawani,",
+      "registration": "196/ 1014",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00363",
+      "date": "2026-12-07 07:52:39",
+      "district": "सांगली",
+      "name": "शिवछाया सेवाभावी संस्था दरीबडची",
+      "taluka": "जत, आटपाडी, कवठेमहाकाळ",
+      "registration": "sangli/000114/2021",
       "status": "प्राप्त"
     }
   ]
