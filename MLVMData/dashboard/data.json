@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-09 07:12:20",
+  "snapshotAt": "2026-12-09 19:09:20",
   "generatedOn": "2026-12-09",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 445,
-    "districtsWithRegistrations": 31,
+    "organizations": 458,
+    "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 6469,
-    "villages": 34058,
+    "workers": 6568,
+    "villages": 34493,
     "verified": 0
   },
   "districts": [
@@ -33,17 +33,17 @@
     },
     {
       "name": "अकोला",
-      "count": 10,
-      "workers": 78,
-      "villages": 1112,
+      "count": 11,
+      "workers": 85,
+      "villages": 1315,
       "verified": 0,
       "activities": {
         "water": 3,
-        "livestock": 2,
-        "survey": 8,
+        "livestock": 3,
+        "survey": 9,
         "scheme": 4,
         "awareness": 8,
-        "relief": 2,
+        "relief": 3,
         "livelihood": 0,
         "community": 0
       }
@@ -67,13 +67,13 @@
     },
     {
       "name": "छत्रपती संभाजीनगर",
-      "count": 51,
-      "workers": 733,
-      "villages": 8482,
+      "count": 52,
+      "workers": 743,
+      "villages": 8484,
       "verified": 0,
       "activities": {
-        "water": 24,
-        "livestock": 18,
+        "water": 25,
+        "livestock": 19,
         "survey": 15,
         "scheme": 9,
         "awareness": 19,
@@ -84,19 +84,19 @@
     },
     {
       "name": "बीड",
-      "count": 30,
-      "workers": 584,
-      "villages": 1573,
+      "count": 32,
+      "workers": 616,
+      "villages": 1637,
       "verified": 0,
       "activities": {
-        "water": 23,
-        "livestock": 19,
-        "survey": 16,
+        "water": 24,
+        "livestock": 20,
+        "survey": 17,
         "scheme": 11,
-        "awareness": 18,
-        "relief": 19,
+        "awareness": 19,
+        "relief": 20,
         "livelihood": 5,
-        "community": 7
+        "community": 8
       }
     },
     {
@@ -118,17 +118,17 @@
     },
     {
       "name": "बुलढाणा",
-      "count": 26,
-      "workers": 283,
-      "villages": 881,
+      "count": 27,
+      "workers": 288,
+      "villages": 906,
       "verified": 0,
       "activities": {
-        "water": 22,
-        "livestock": 14,
+        "water": 23,
+        "livestock": 15,
         "survey": 11,
         "scheme": 5,
         "awareness": 20,
-        "relief": 5,
+        "relief": 6,
         "livelihood": 5,
         "community": 2
       }
@@ -152,19 +152,19 @@
     },
     {
       "name": "धाराशिव",
-      "count": 60,
-      "workers": 631,
-      "villages": 2532,
+      "count": 65,
+      "workers": 662,
+      "villages": 2618,
       "verified": 0,
       "activities": {
-        "water": 36,
-        "livestock": 44,
-        "survey": 34,
-        "scheme": 11,
-        "awareness": 25,
-        "relief": 19,
+        "water": 40,
+        "livestock": 46,
+        "survey": 35,
+        "scheme": 12,
+        "awareness": 29,
+        "relief": 21,
         "livelihood": 8,
-        "community": 6
+        "community": 7
       }
     },
     {
@@ -356,16 +356,16 @@
     },
     {
       "name": "नांदेड",
-      "count": 46,
-      "workers": 484,
-      "villages": 1667,
+      "count": 48,
+      "workers": 496,
+      "villages": 1712,
       "verified": 0,
       "activities": {
         "water": 34,
-        "livestock": 26,
-        "survey": 24,
+        "livestock": 27,
+        "survey": 25,
         "scheme": 15,
-        "awareness": 14,
+        "awareness": 15,
         "relief": 11,
         "livelihood": 5,
         "community": 2
@@ -475,14 +475,14 @@
     },
     {
       "name": "रत्नागिरी",
-      "count": 0,
-      "workers": 0,
-      "villages": 0,
+      "count": 1,
+      "workers": 2,
+      "villages": 10,
       "verified": 0,
       "activities": {
         "water": 0,
         "livestock": 0,
-        "survey": 0,
+        "survey": 1,
         "scheme": 0,
         "awareness": 0,
         "relief": 0,
@@ -631,32 +631,32 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 276
+      "count": 283
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 232
+      "count": 239
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 227
+      "count": 232
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 114
+      "count": 115
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 233
+      "count": 239
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 143
+      "count": 148
     },
     {
       "key": "livelihood",
@@ -666,7 +666,7 @@
     {
       "key": "community",
       "label": "समुदाय व सामाजिक आधार",
-      "count": 47
+      "count": 49
     }
   ],
   "dates": [
@@ -724,12 +724,12 @@
     },
     {
       "date": "2026-12-09",
-      "count": 1
+      "count": 14
     }
   ],
   "quality": {
-    "notYetVerified": 445,
-    "noMatchedCapacityCategory": 31,
-    "taggedCapacity": 414
+    "notYetVerified": 458,
+    "noMatchedCapacityCategory": 32,
+    "taggedCapacity": 426
   }
 }
