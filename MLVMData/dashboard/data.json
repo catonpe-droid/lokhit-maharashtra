@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-08 21:29:52",
-  "generatedOn": "2026-12-08",
+  "snapshotAt": "2026-12-09 07:12:20",
+  "generatedOn": "2026-12-09",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 436,
+    "organizations": 445,
     "districtsWithRegistrations": 31,
     "districtsTotal": 36,
-    "workers": 6348,
-    "villages": 33695,
+    "workers": 6469,
+    "villages": 34058,
     "verified": 0
   },
   "districts": [
@@ -50,32 +50,32 @@
     },
     {
       "name": "अमरावती",
-      "count": 3,
-      "workers": 45,
-      "villages": 90,
+      "count": 4,
+      "workers": 85,
+      "villages": 140,
       "verified": 0,
       "activities": {
         "water": 2,
         "livestock": 1,
         "survey": 1,
         "scheme": 0,
-        "awareness": 2,
-        "relief": 1,
+        "awareness": 3,
+        "relief": 2,
         "livelihood": 0,
         "community": 0
       }
     },
     {
       "name": "छत्रपती संभाजीनगर",
-      "count": 50,
-      "workers": 718,
-      "villages": 8459,
+      "count": 51,
+      "workers": 733,
+      "villages": 8482,
       "verified": 0,
       "activities": {
-        "water": 23,
-        "livestock": 17,
-        "survey": 14,
-        "scheme": 8,
+        "water": 24,
+        "livestock": 18,
+        "survey": 15,
+        "scheme": 9,
         "awareness": 19,
         "relief": 10,
         "livelihood": 4,
@@ -135,14 +135,14 @@
     },
     {
       "name": "चंद्रपूर",
-      "count": 9,
-      "workers": 205,
-      "villages": 632,
+      "count": 10,
+      "workers": 231,
+      "villages": 672,
       "verified": 0,
       "activities": {
         "water": 5,
-        "livestock": 3,
-        "survey": 4,
+        "livestock": 4,
+        "survey": 5,
         "scheme": 1,
         "awareness": 6,
         "relief": 3,
@@ -152,17 +152,17 @@
     },
     {
       "name": "धाराशिव",
-      "count": 57,
-      "workers": 608,
-      "villages": 2437,
+      "count": 60,
+      "workers": 631,
+      "villages": 2532,
       "verified": 0,
       "activities": {
-        "water": 33,
-        "livestock": 43,
+        "water": 36,
+        "livestock": 44,
         "survey": 34,
         "scheme": 11,
         "awareness": 25,
-        "relief": 18,
+        "relief": 19,
         "livelihood": 8,
         "community": 6
       }
@@ -288,17 +288,17 @@
     },
     {
       "name": "लातूर",
-      "count": 44,
-      "workers": 530,
-      "villages": 4315,
+      "count": 45,
+      "workers": 532,
+      "villages": 4415,
       "verified": 0,
       "activities": {
-        "water": 29,
-        "livestock": 28,
+        "water": 30,
+        "livestock": 29,
         "survey": 25,
         "scheme": 20,
         "awareness": 26,
-        "relief": 18,
+        "relief": 19,
         "livelihood": 9,
         "community": 4
       }
@@ -611,19 +611,19 @@
     },
     {
       "name": "यवतमाळ",
-      "count": 21,
-      "workers": 549,
-      "villages": 1330,
+      "count": 23,
+      "workers": 564,
+      "villages": 1385,
       "verified": 0,
       "activities": {
-        "water": 11,
-        "livestock": 6,
-        "survey": 12,
+        "water": 13,
+        "livestock": 8,
+        "survey": 13,
         "scheme": 3,
-        "awareness": 10,
+        "awareness": 12,
         "relief": 5,
-        "livelihood": 2,
-        "community": 2
+        "livelihood": 3,
+        "community": 3
       }
     }
   ],
@@ -631,49 +631,45 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 269
+      "count": 276
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 226
+      "count": 232
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 224
+      "count": 227
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 113
+      "count": 114
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 230
+      "count": 233
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 140
+      "count": 143
     },
     {
       "key": "livelihood",
       "label": "शेती व उपजीविका",
-      "count": 61
+      "count": 62
     },
     {
       "key": "community",
       "label": "समुदाय व सामाजिक आधार",
-      "count": 46
+      "count": 47
     }
   ],
   "dates": [
-    {
-      "date": "2026-11-23",
-      "count": 38
-    },
     {
       "date": "2026-11-24",
       "count": 37
@@ -724,12 +720,16 @@
     },
     {
       "date": "2026-12-08",
-      "count": 32
+      "count": 40
+    },
+    {
+      "date": "2026-12-09",
+      "count": 1
     }
   ],
   "quality": {
-    "notYetVerified": 436,
+    "notYetVerified": 445,
     "noMatchedCapacityCategory": 31,
-    "taggedCapacity": 405
+    "taggedCapacity": 414
   }
 }
