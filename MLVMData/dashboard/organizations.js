@@ -143,7 +143,7 @@
  function setRecords(arr,source,stamp) {
    const clean=cleanRows(arr);
    if(!clean.length)throw Error('No valid MLVM organisation records');
-   if(records.length && clean.length < records.length){
+   if(source!=='प्रकाशित Google Sheet' && records.length && clean.length < records.length){
      const extra=new Map(clean.map(r=>[r.id,r.details]));
      records=records.map(r=>extra.has(r.id)?{...r,details:extra.get(r.id)}:r);
      $('orgSource').textContent=lastSource+' • नवीन नोंदी असलेली जतन केलेली यादी दाखवत आहोत';render();return;
@@ -160,7 +160,7 @@
  async function loadDirectory(){
    if(isLoading)return;isLoading=true;
    $('orgSource').textContent=records.length?'नवीन नोंदी तपासत आहोत...':'माहिती वाचली जात आहे...';
-   try{
+   if(!records.length)try{
      const res=await fetch('./organizations.json?nocache='+Date.now(),{cache:'no-store'});
      if(!res.ok)throw Error('Snapshot HTTP '+res.status);
      const snapshot=await res.json();
@@ -172,13 +172,15 @@
      const res=await fetch(CSV_URL+'&nocache='+Date.now(),{cache:'no-store',signal:abort.signal,redirect:'follow'});
      if(!res.ok)throw Error('Published CSV HTTP '+res.status);
      const str=await res.text(),parsed=parseCSV(str);
+     const expected=['MLVM नोंदणी ID','नोंदणी तारीख व वेळ','जिल्हा','संस्थेचे नाव','संस्थाप्रमुखाचे नाव','संपर्क क्रमांक','कार्यक्षेत्र तालुका','कार्यक्षेत्रातील गावसंख्या','दुष्काळ निवारणासाठी योगदान','कार्यकर्त्यांची संख्या','संस्थेचा अधिकृत नोंदणी क्रमांक','ई-मेल','नोंदणीची स्थिती','पडताळणीची नोंद','दुबार तपासणी की'];
+     if(!expected.every((h,i)=>String(parsed[0]?.[i]||'').trim()===h))throw Error('Unexpected directory schema');
      const clean=parsed.slice(1).map(row=>fromArray(row,parsed[0]||[]));
      if(clean.filter(valid).length<1)throw Error('Published data has no identifiable MLVM IDs');
      setRecords(clean,'प्रकाशित Google Sheet',clean.map(x=>x.date).sort().at(-1));
    }catch(e){
      console.warn('Published CSV unavailable; keeping validated directory snapshot',e);
      if(!records.length)$('orgSource').textContent='यादी वाचता आली नाही • थोड्या वेळाने पुन्हा प्रयत्न करा';
-     else if(lastSource!=='प्रकाशित Google Sheet')$('orgSource').textContent+=' • थेट शीट उपलब्ध नसल्याने शेवटची जतन केलेली यादी';
+     else $('orgSource').textContent='Live जोडणी नाही • शेवटची उपलब्ध यादी • '+records.length+' संस्था';
    }finally{clearTimeout(timer);isLoading=false;render()}
  }
  function exportCSV(){
@@ -201,5 +203,5 @@
  $('refreshBtn')?.addEventListener('click',loadDirectory);
  const hint=el('p','org-profile-hint','संस्थेचे नाव किंवा MLVM क्रमांक निवडा आणि सविस्तर संस्था परिचय पहा.');
  $('orgRows').closest('.directory-scroll').before(hint);
- render();loadDirectory();
+ render();loadDirectory();setInterval(loadDirectory,120000);
 })();
