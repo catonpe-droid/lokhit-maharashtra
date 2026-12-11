@@ -22,7 +22,7 @@ const liveApi=String(window.MLVM_PUBLIC_STATS_API||'').trim();
 let loading=false;
 function setConnectionStatus(live,failed=false){
  const txt=document.querySelector('.top-status'),dot=document.querySelector('.status-dot');
- if(txt)txt.textContent=data?.sourceMode==='published_csv'?(failed?'माहिती वाचता आली नाही':'CSV डेटा • Refresh करून पाहा'):live?'थेट अद्ययावत डेटा':failed?'माहिती वाचता आली नाही':'मागील उपलब्ध माहिती';
+ if(txt)txt.textContent=data?.sourceMode==='published_csv'?(failed?'Live जोडणी नाही • मागील आकडे':'प्रकाशित Google Sheet • स्वयंचलित अपडेट'):live?'थेट अद्ययावत डेटा':failed?'माहिती वाचता आली नाही':'मागील उपलब्ध माहिती';
  if(dot){
   dot.style.background=data?.sourceMode==='published_csv'&&!failed?'#26885d':live?'#26885d':failed?'#bc5855':'#e9b668';
   dot.style.boxShadow=data?.sourceMode==='published_csv'&&!failed?'0 0 0 4px #d9f3e7':live?'0 0 0 4px #d9f3e7':failed?'0 0 0 4px #ffe6e1':'0 0 0 4px #fbf0dc';
@@ -61,40 +61,62 @@ const ns='http://www.w3.org/2000/svg';
 const svg=(name,attrs)=>{const e=document.createElementNS(ns,name);Object.entries(attrs||{}).forEach(([k,v])=>e.setAttribute(k,String(v)));return e};
 const sorted=()=>[...(data?.districts||[])].sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name,'mr'));
 
-/* Organization KPI uses the existing, read-only Consent directory bridge.
- * Other charts remain explicitly dated snapshots until an aggregate feed is available.
+/* Aggregate the existing published NGO CSV, with strict schema validation.
+ * Never render or persist individual contact data from the source.
  */
-let organizationLiveCount=null, organizationLiveState='loading', organizationCountBusy=false;
-function renderOrganizationCount(){
- const el=$('mOrganizations');if(!el)return;
- const value=organizationLiveCount??data?.totals?.organizations;
- if(value!=null)el.textContent=fmt(value);
- const note=el.closest('.metric')?.querySelector('.metric-note');
- if(note)note.textContent=organizationLiveState==='live'?'प्राप्त अर्ज • थेट Google Sheet':organizationLiveCount!==null?'शेवटचा मिळालेला आकडा • Live जोडणी नाही':organizationLiveState==='loading'?'प्राप्त अर्ज • Live तपासत आहोत':'जतन केलेला आकडा • Live जोडणी नाही';
+const NGO_CSV='https://docs.google.com/spreadsheets/d/e/2PACX-1vR9Wl653D8WU3JNusIsfDJapFaKuRnBnBDLjDBWBPBAtDlu7jWrzBDDXqvoUjYE5qqSxWchQ-gt-twM/pub?output=csv';
+const NGO_HEADERS=['MLVM नोंदणी ID','नोंदणी तारीख व वेळ','जिल्हा','संस्थेचे नाव','संस्थाप्रमुखाचे नाव','संपर्क क्रमांक','कार्यक्षेत्र तालुका','कार्यक्षेत्रातील गावसंख्या','दुष्काळ निवारणासाठी योगदान','कार्यकर्त्यांची संख्या','संस्थेचा अधिकृत नोंदणी क्रमांक','ई-मेल','नोंदणीची स्थिती','पडताळणीची नोंद','दुबार तपासणी की'];
+const CAPACITY=[
+ ['water','जलसंधारण व पाणी',/पाणी|पाण्य|जल|बंधार|तलाव|विहीर|शेततळ|water|watershed|irrigation/i],
+ ['livestock','चारा व पशुधन',/चारा|पशु|पशू|जनावर|गुरे|fodder|livestock|cattle|animal/i],
+ ['survey','सर्वेक्षण व लाभार्थी',/सर्वे|सर्व्हे|सर्वेक्षण|लाभार्थ|माहिती संकलन|survey|beneficiar|data collection/i],
+ ['scheme','शासकीय योजना व समन्वय',/शासन|शासकीय|सरकार|योजना|समन्वय|मनरेगा|सरकारी|scheme|government|convergence|mgnrega/i],
+ ['awareness','जनजागृती व प्रशिक्षण',/जागृती|जागरण|प्रशिक्षण|शिबिर|मार्गदर्शन|awareness|training|workshop/i],
+ ['relief','मदत व साहित्य वितरण',/मदत|वाटप|वितरण|किट|धान्य|अन्न|रेशन|relief|distribution|food kit/i],
+ ['livelihood','शेती व उपजीविका',/शेती|शेतकरी|उपजीविका|रोजगार|कृषी|कृषि|agricultur|livelihood|employment|farming/i],
+ ['community','समुदाय व सामाजिक आधार',/समुदाय|सामाजिक आधार|समुपदेशन|मानसिक|आरोग्य|बचत गट|community|counsel|health|self.help/i]
+];
+function parseNgoCSV(input){
+ const rows=[];let row=[],v='',q=false;const s=String(input).replace(/^\uFEFF/,'');
+ for(let i=0;i<s.length;i++){const c=s[i];if(c==='"'){if(q&&s[i+1]==='"'){v+='"';i++;}else q=!q;}else if(c===','&&!q){row.push(v);v='';}else if((c==='\r'||c==='\n')&&!q){if(c==='\r'&&s[i+1]==='\n')i++;row.push(v);if(row.some(x=>x.trim()))rows.push(row);row=[];v='';}else v+=c;}
+ if(q)throw Error('Incomplete CSV');row.push(v);if(row.some(x=>x.trim()))rows.push(row);return rows;
 }
-async function refreshOrganizationCount(){
- if(organizationCountBusy)return;organizationCountBusy=true;
- const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),18000);
- try{
-  const res=await fetch('https://paryayorg.in/MLVMConsent/api.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'directory'}),credentials:'omit',cache:'no-store',signal:abort.signal});
-  if(!res.ok)throw Error('Directory HTTP '+res.status);
-  const json=await res.json();
-  if(json.ok!==true||!Array.isArray(json.rows))throw Error('Invalid directory response');
-  const ids=new Set();
-  for(const row of json.rows){
-   const id=String(row?.id||'').trim();
-   if(!/^MLVM-\d{2}-\d{5,12}$/.test(id))throw Error('Invalid registration ID');
-   ids.add(id);
-  }
-  if(!ids.size&&(data?.totals?.organizations||organizationLiveCount||0)>0)throw Error('Unexpected empty directory');
-  organizationLiveCount=ids.size;organizationLiveState='live';
- }catch(err){organizationLiveState='failed';console.warn('MLVM organization KPI live count unavailable',err);}
- finally{clearTimeout(timer);organizationCountBusy=false;renderOrganizationCount();}
+function aggregateNgoCSV(csv){
+ const rows=parseNgoCSV(csv), h=rows.shift()||[];
+ if(!NGO_HEADERS.every((v,i)=>String(h[i]||'').trim()===v))throw Error('Unexpected NGO registration schema');
+ const zero=()=>Object.fromEntries(CAPACITY.map(([key])=>[key,0]));
+ const districts=sourceNames.map(name=>({name,count:0,workers:0,villages:0,verified:0,activities:zero()}));
+ const byName=new Map(districts.map(d=>[d.name,d])),activities=zero(),dates=new Map(),seen=new Set();
+ const totals={organizations:0,districtsWithRegistrations:0,districtsTotal:36,workers:0,villages:0,verified:0};
+ let tagged=0,last='';
+ const num=x=>{const s=String(x??'').trim().replace(/,/g,'').replace(/[०-९]/g,c=>String('०१२३४५६७८९'.indexOf(c)));if(!/^\d+(?:\.0+)?$/.test(s))throw Error('Invalid numeric value');return Number(s);};
+ for(const r of rows){
+  const id=String(r[0]||'').trim();if(!id)continue;
+  if(!/^MLVM-\d{2}-\d{5,12}$/.test(id))throw Error('Unexpected registration ID');
+  if(seen.has(id))continue;seen.add(id);
+  const d=byName.get(nameFromMap(String(r[2]||'').trim()));if(!d)throw Error('Unrecognized district');
+  const villages=num(r[7]),workers=num(r[9]),stamp=String(r[1]||'').trim(),day=stamp.slice(0,10);
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(day))throw Error('Unexpected registration date');
+  const verified=/^(पडताळलेले|पडताळणी पूर्ण|पडताळले|verified)$/i.test(String(r[12]||'').trim());
+  totals.organizations++;d.count++;totals.workers+=workers;d.workers+=workers;totals.villages+=villages;d.villages+=villages;
+  if(verified){totals.verified++;d.verified++;}
+  let matched=false;for(const [key,,pattern] of CAPACITY){if(pattern.test(String(r[8]||''))){activities[key]++;d.activities[key]++;matched=true;}}
+  if(matched)tagged++;
+  dates.set(day,(dates.get(day)||0)+1);if(stamp>last)last=stamp;
+ }
+ if(!totals.organizations)throw Error('Empty registration source');
+ totals.districtsWithRegistrations=districts.filter(d=>d.count).length;
+ return {ok:true,schemaVersion:1,live:true,sourceMode:'published_csv',snapshotAt:new Date().toLocaleString('sv-SE',{timeZone:'Asia/Kolkata'}),lastRegistrationAt:last,totals,districts,activities:CAPACITY.map(([key,label])=>({key,label,count:activities[key]})),dates:[...dates].sort((a,b)=>a[0].localeCompare(b[0])).map(([date,count])=>({date,count})),quality:{notYetVerified:totals.organizations-totals.verified,noMatchedCapacityCategory:totals.organizations-tagged,taggedCapacity:tagged}};
+}
+async function requestPublishedStats(){
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),18000);
+ try{const res=await fetch(NGO_CSV+'&nocache='+Date.now(),{cache:'no-store',credentials:'omit',signal:controller.signal});if(!res.ok)throw Error('CSV HTTP '+res.status);return aggregateNgoCSV(await res.text());}finally{clearTimeout(timer);}
 }
 
 function updateMetrics(){
  const t=data.totals;
- renderOrganizationCount();
+ $('mOrganizations').textContent=fmt(t.organizations);
+ $('mOrganizations').closest('.metric').querySelector('.metric-note').textContent=data.live?'प्राप्त अर्ज • प्रकाशित Google Sheet':'प्राप्त अर्ज • जतन केलेली आकडेवारी';
  $('mDistricts').textContent=fmt(t.districtsWithRegistrations);
  $('mWorkers').textContent=fmt(t.workers);
  $('mVillages').textContent=fmt(t.villages);
@@ -109,7 +131,7 @@ function updateMetrics(){
  $('qualityProgress').style.width=(t.organizations?t.verified/t.organizations*100:0)+'%';
  const dt=String(data.snapshotAt||'').trim();
  const s=dt?dt.replace('T',' ').slice(0,16):'तारीख उपलब्ध नाही';
- $('updatedStamp').textContent=(data.sourceMode==='published_csv'?'शेवटचा डेटा अपडेट: ':data.live?'शेवटचा तपास: ':'डेटा स्नॅपशॉट: ')+s+' IST';
+ $('updatedStamp').textContent=(data.sourceMode==='published_csv'?'शेवटचा Live तपास: ':data.live?'शेवटचा तपास: ':'डेटा स्नॅपशॉट: ')+s+' IST';
  $('footerTime').textContent=' • '+s;
 }
 function drawRanks(){
@@ -254,6 +276,9 @@ async function load(){
    catch(err){sourceError=err;console.warn('MLVM live statistics unavailable',err);}
   }
   if(!json){
+   try{json=await requestPublishedStats();sourceError=null;}catch(err){sourceError=err;console.warn('Published NGO stats unavailable',err);}
+  }
+  if(!json){
    if(data?.live){
     $('updatedStamp').textContent='Live जोडणी तात्पुरती बंद • मागील आकडे दाखवत आहोत';
     setConnectionStatus(false,true);return;
@@ -292,6 +317,4 @@ document.querySelectorAll('th.sortable').forEach(el=>{const act=()=>{const k=el.
 const spy=()=>{let current='overview';document.querySelectorAll('section[id]').forEach(section=>{if(section.getBoundingClientRect().top<180)current=section.id});document.querySelectorAll('.nav-link').forEach(a=>a.classList.toggle('active',a.hash==='#'+current))};
 window.addEventListener('scroll',spy,{passive:true});
 load();
-refreshOrganizationCount();
-$('refreshBtn').addEventListener('click',refreshOrganizationCount);
-setInterval(refreshOrganizationCount,120000);
+setInterval(load,120000);
