@@ -60,9 +60,41 @@ const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const ns='http://www.w3.org/2000/svg';
 const svg=(name,attrs)=>{const e=document.createElementNS(ns,name);Object.entries(attrs||{}).forEach(([k,v])=>e.setAttribute(k,String(v)));return e};
 const sorted=()=>[...(data?.districts||[])].sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name,'mr'));
+
+/* Organization KPI uses the existing, read-only Consent directory bridge.
+ * Other charts remain explicitly dated snapshots until an aggregate feed is available.
+ */
+let organizationLiveCount=null, organizationLiveState='loading', organizationCountBusy=false;
+function renderOrganizationCount(){
+ const el=$('mOrganizations');if(!el)return;
+ const value=organizationLiveCount??data?.totals?.organizations;
+ if(value!=null)el.textContent=fmt(value);
+ const note=el.closest('.metric')?.querySelector('.metric-note');
+ if(note)note.textContent=organizationLiveState==='live'?'प्राप्त अर्ज • थेट Google Sheet':organizationLiveCount!==null?'शेवटचा मिळालेला आकडा • Live जोडणी नाही':organizationLiveState==='loading'?'प्राप्त अर्ज • Live तपासत आहोत':'जतन केलेला आकडा • Live जोडणी नाही';
+}
+async function refreshOrganizationCount(){
+ if(organizationCountBusy)return;organizationCountBusy=true;
+ const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),18000);
+ try{
+  const res=await fetch('https://paryayorg.in/MLVMConsent/api.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'directory'}),credentials:'omit',cache:'no-store',signal:abort.signal});
+  if(!res.ok)throw Error('Directory HTTP '+res.status);
+  const json=await res.json();
+  if(json.ok!==true||!Array.isArray(json.rows))throw Error('Invalid directory response');
+  const ids=new Set();
+  for(const row of json.rows){
+   const id=String(row?.id||'').trim();
+   if(!/^MLVM-\d{2}-\d{5,12}$/.test(id))throw Error('Invalid registration ID');
+   ids.add(id);
+  }
+  if(!ids.size&&(data?.totals?.organizations||organizationLiveCount||0)>0)throw Error('Unexpected empty directory');
+  organizationLiveCount=ids.size;organizationLiveState='live';
+ }catch(err){organizationLiveState='failed';console.warn('MLVM organization KPI live count unavailable',err);}
+ finally{clearTimeout(timer);organizationCountBusy=false;renderOrganizationCount();}
+}
+
 function updateMetrics(){
  const t=data.totals;
- $('mOrganizations').textContent=fmt(t.organizations);
+ renderOrganizationCount();
  $('mDistricts').textContent=fmt(t.districtsWithRegistrations);
  $('mWorkers').textContent=fmt(t.workers);
  $('mVillages').textContent=fmt(t.villages);
@@ -260,3 +292,6 @@ document.querySelectorAll('th.sortable').forEach(el=>{const act=()=>{const k=el.
 const spy=()=>{let current='overview';document.querySelectorAll('section[id]').forEach(section=>{if(section.getBoundingClientRect().top<180)current=section.id});document.querySelectorAll('.nav-link').forEach(a=>a.classList.toggle('active',a.hash==='#'+current))};
 window.addEventListener('scroll',spy,{passive:true});
 load();
+refreshOrganizationCount();
+$('refreshBtn').addEventListener('click',refreshOrganizationCount);
+setInterval(refreshOrganizationCount,120000);
