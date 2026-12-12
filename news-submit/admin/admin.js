@@ -80,25 +80,36 @@
   function countDesc(){$('desc-count').textContent=String($('description').value||'').length}
   function renderList(){
     const search=$('search').value.trim().toLowerCase();
-    const list=posts.filter(p=>(filter==='all'||p.status===filter)&&(!search||[p.title,p.category,p.author,p.slug].join(' ').toLowerCase().includes(search)));
+    const matches=posts.filter(p=>(filter==='all'||p.status===filter)&&(!search||[p.title,p.category,p.author,p.slug].join(' ').toLowerCase().includes(search)));
+    const pages=Math.max(1,Math.ceil(matches.length/24));
+    page=Math.min(Math.max(page,1),pages);hasMore=page<pages;
+    const list=matches.slice((page-1)*24,page*24);
     const root=$('post-list');root.replaceChildren();
-    if(!list.length){const note=document.createElement('p');note.className='muted';note.textContent='या पानावर जुळणारी बातमी नाही.';root.append(note);}
+    if(!list.length){const note=document.createElement('p');note.className='muted';note.textContent='जुळणारी बातमी नाही.';root.append(note);}
     list.forEach(p=>{
       const button=document.createElement('button');button.type='button';button.className='post-item'+(active?.slug===p.slug?' active':'');
       const strong=document.createElement('strong');strong.textContent=p.title||p.slug;
       const small=document.createElement('small');small.textContent=(p.status==='draft'?'📝 मसुदा':'✅ प्रकाशित')+' · '+(p.category||'')+' · '+String(p.date||'').slice(0,10);
       button.append(strong,small);button.addEventListener('click',()=>openPost(p.slug));root.append(button);
     });
-    $('list-info').textContent=posts.length+' बातम्या · पान '+page+(hasMore?' · पुढील पान उपलब्ध':'');
+    $('list-info').textContent=matches.length+' / '+posts.length+' बातम्या · पान '+page+' / '+pages;
     $('page-number').textContent=String(page);$('prev-page').disabled=page<=1;$('next-page').disabled=!hasMore;
   }
   async function loadList(){
     if(!ready)return;
-    $('list-info').textContent='जुन्या बातम्या लोड होत आहेत…';
-    const data=await api('/list?page='+page+'&limit=24');
-    posts=Array.isArray(data.posts)?data.posts:[];
-    hasMore=!!data.hasMore;
-    posts.sort((a,b)=>String(b.updated||b.date||'').localeCompare(String(a.updated||a.date||'')));
+    $('list-info').textContent='सर्व बातम्या लोड होत आहेत…';
+    const all=new Map();
+    let serverPage=1, more=true;
+    while(more){
+      const data=await api('/list?page='+serverPage+'&limit=24');
+      if(!Array.isArray(data.posts))throw Error('बातम्यांची यादी उपलब्ध नाही.');
+      for(const item of data.posts)if(item?.slug)all.set(item.slug,item);
+      more=!!data.hasMore;
+      if(more&&serverPage>=500)throw Error('सर्व बातम्या लोड करता आल्या नाहीत.');
+      serverPage++;
+    }
+    const dateValue=p=>Date.parse(p.updated||p.date||'')||0;
+    posts=[...all.values()].sort((a,b)=>dateValue(b)-dateValue(a)||String(a.slug).localeCompare(String(b.slug)));
     renderList();
   }
   async function openPost(slug){
@@ -465,12 +476,12 @@
       const el=$('slug');el.value=el.value.toLowerCase().replace(/\s+/g,'-').replace(/[^a-z0-9-]/g,'').replace(/-+/g,'-').slice(0,80);
       updateSlugPreview();
     });
-    $('search').addEventListener('input',renderList);
+    $('search').addEventListener('input',()=>{page=1;renderList()});
     document.querySelectorAll('[data-status]').forEach(b=>b.addEventListener('click',()=>{
-      filter=b.dataset.status;document.querySelectorAll('[data-status]').forEach(x=>x.classList.toggle('active',x===b));renderList();
+      page=1;filter=b.dataset.status;document.querySelectorAll('[data-status]').forEach(x=>x.classList.toggle('active',x===b));renderList();
     }));
-    $('prev-page').addEventListener('click',async()=>{if(page<=1||busy)return;page--;try{await loadList()}catch(e){page++;alertMsg(e.message,true)}});
-    $('next-page').addEventListener('click',async()=>{if(!hasMore||busy)return;page++;try{await loadList()}catch(e){page--;alertMsg(e.message,true)}});
+    $('prev-page').addEventListener('click',()=>{if(page<=1||busy)return;page--;renderList()});
+    $('next-page').addEventListener('click',()=>{if(!hasMore||busy)return;page++;renderList()});
     $('photo').addEventListener('change',()=>{
       resetPreviewPhoto();
       const f=$('photo').files[0];
