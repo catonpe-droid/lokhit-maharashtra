@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-11 15:37:22",
-  "generatedOn": "2026-12-11",
+  "snapshotAt": "2026-12-12 08:45:40",
+  "generatedOn": "2026-12-12",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 474,
+    "organizations": 481,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 6763,
-    "villages": 34909,
+    "workers": 6870,
+    "villages": 35346,
     "verified": 0
   },
   "districts": [
@@ -220,36 +220,36 @@
     },
     {
       "name": "हिंगोली",
-      "count": 29,
-      "workers": 360,
-      "villages": 1461,
+      "count": 30,
+      "workers": 370,
+      "villages": 1471,
       "verified": 0,
       "activities": {
-        "water": 23,
-        "livestock": 17,
+        "water": 24,
+        "livestock": 18,
         "survey": 17,
-        "scheme": 10,
-        "awareness": 18,
-        "relief": 11,
-        "livelihood": 8,
-        "community": 5
+        "scheme": 11,
+        "awareness": 19,
+        "relief": 12,
+        "livelihood": 9,
+        "community": 6
       }
     },
     {
       "name": "जळगाव",
-      "count": 4,
-      "workers": 100,
-      "villages": 637,
+      "count": 5,
+      "workers": 110,
+      "villages": 687,
       "verified": 0,
       "activities": {
-        "water": 2,
+        "water": 3,
         "livestock": 1,
-        "survey": 3,
-        "scheme": 3,
-        "awareness": 3,
+        "survey": 4,
+        "scheme": 4,
+        "awareness": 4,
         "relief": 1,
-        "livelihood": 0,
-        "community": 0
+        "livelihood": 1,
+        "community": 1
       }
     },
     {
@@ -339,35 +339,35 @@
     },
     {
       "name": "नागपूर",
-      "count": 6,
-      "workers": 75,
-      "villages": 247,
+      "count": 7,
+      "workers": 78,
+      "villages": 262,
       "verified": 0,
       "activities": {
-        "water": 3,
+        "water": 4,
         "livestock": 1,
-        "survey": 4,
-        "scheme": 1,
-        "awareness": 4,
+        "survey": 5,
+        "scheme": 2,
+        "awareness": 5,
         "relief": 1,
-        "livelihood": 0,
+        "livelihood": 1,
         "community": 1
       }
     },
     {
       "name": "नांदेड",
-      "count": 54,
-      "workers": 561,
-      "villages": 1779,
+      "count": 58,
+      "workers": 645,
+      "villages": 2141,
       "verified": 0,
       "activities": {
-        "water": 37,
-        "livestock": 30,
+        "water": 39,
+        "livestock": 32,
         "survey": 30,
-        "scheme": 15,
-        "awareness": 18,
-        "relief": 12,
-        "livelihood": 6,
+        "scheme": 17,
+        "awareness": 20,
+        "relief": 15,
+        "livelihood": 7,
         "community": 2
       }
     },
@@ -631,42 +631,42 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 292
+      "count": 297
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 247
+      "count": 250
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 244
+      "count": 246
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 118
+      "count": 123
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 246
+      "count": 251
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 153
+      "count": 157
     },
     {
       "key": "livelihood",
       "label": "शेती व उपजीविका",
-      "count": 67
+      "count": 71
     },
     {
       "key": "community",
       "label": "समुदाय व सामाजिक आधार",
-      "count": 50
+      "count": 52
     }
   ],
   "dates": [
@@ -724,12 +724,12 @@
     },
     {
       "date": "2026-12-11",
-      "count": 3
+      "count": 10
     }
   ],
   "quality": {
-    "notYetVerified": 474,
+    "notYetVerified": 481,
     "noMatchedCapacityCategory": 33,
-    "taggedCapacity": 441
+    "taggedCapacity": 448
   }
 }
