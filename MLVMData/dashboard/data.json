@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-13 13:06:49",
-  "generatedOn": "2026-12-13",
+  "snapshotAt": "2026-12-14 04:35:06",
+  "generatedOn": "2026-12-14",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 505,
+    "organizations": 507,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 7226,
-    "villages": 37867,
+    "workers": 7236,
+    "villages": 37896,
     "verified": 0
   },
   "districts": [
@@ -50,14 +50,14 @@
     },
     {
       "name": "अमरावती",
-      "count": 4,
-      "workers": 85,
-      "villages": 140,
+      "count": 5,
+      "workers": 91,
+      "villages": 149,
       "verified": 0,
       "activities": {
         "water": 2,
         "livestock": 1,
-        "survey": 1,
+        "survey": 2,
         "scheme": 0,
         "awareness": 3,
         "relief": 2,
@@ -611,16 +611,16 @@
     },
     {
       "name": "यवतमाळ",
-      "count": 27,
-      "workers": 596,
-      "villages": 1528,
+      "count": 28,
+      "workers": 600,
+      "villages": 1548,
       "verified": 0,
       "activities": {
-        "water": 16,
+        "water": 17,
         "livestock": 10,
-        "survey": 16,
+        "survey": 17,
         "scheme": 3,
-        "awareness": 14,
+        "awareness": 15,
         "relief": 6,
         "livelihood": 3,
         "community": 4
@@ -631,7 +631,7 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 315
+      "count": 316
     },
     {
       "key": "livestock",
@@ -641,7 +641,7 @@
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 258
+      "count": 260
     },
     {
       "key": "scheme",
@@ -651,7 +651,7 @@
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 267
+      "count": 268
     },
     {
       "key": "relief",
@@ -724,12 +724,12 @@
     },
     {
       "date": "2026-12-13",
-      "count": 7
+      "count": 9
     }
   ],
   "quality": {
-    "notYetVerified": 505,
+    "notYetVerified": 507,
     "noMatchedCapacityCategory": 37,
-    "taggedCapacity": 468
+    "taggedCapacity": 470
   }
 }
