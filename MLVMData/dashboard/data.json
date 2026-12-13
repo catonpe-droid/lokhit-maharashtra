@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-12 23:48:23",
-  "generatedOn": "2026-12-12",
+  "snapshotAt": "2026-12-13 13:06:49",
+  "generatedOn": "2026-12-13",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 498,
+    "organizations": 505,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 7151,
-    "villages": 37565,
+    "workers": 7226,
+    "villages": 37867,
     "verified": 0
   },
   "districts": [
@@ -152,19 +152,19 @@
     },
     {
       "name": "धाराशिव",
-      "count": 67,
-      "workers": 689,
-      "villages": 2708,
+      "count": 69,
+      "workers": 708,
+      "villages": 2752,
       "verified": 0,
       "activities": {
-        "water": 41,
-        "livestock": 46,
-        "survey": 35,
-        "scheme": 12,
-        "awareness": 29,
-        "relief": 21,
+        "water": 42,
+        "livestock": 48,
+        "survey": 37,
+        "scheme": 13,
+        "awareness": 31,
+        "relief": 22,
         "livelihood": 9,
-        "community": 7
+        "community": 8
       }
     },
     {
@@ -237,19 +237,19 @@
     },
     {
       "name": "जळगाव",
-      "count": 5,
-      "workers": 110,
-      "villages": 687,
+      "count": 6,
+      "workers": 126,
+      "villages": 735,
       "verified": 0,
       "activities": {
         "water": 3,
         "livestock": 1,
         "survey": 4,
-        "scheme": 4,
-        "awareness": 4,
+        "scheme": 5,
+        "awareness": 5,
         "relief": 1,
-        "livelihood": 1,
-        "community": 1
+        "livelihood": 2,
+        "community": 2
       }
     },
     {
@@ -288,19 +288,19 @@
     },
     {
       "name": "लातूर",
-      "count": 47,
-      "workers": 554,
-      "villages": 4450,
+      "count": 48,
+      "workers": 559,
+      "villages": 4460,
       "verified": 0,
       "activities": {
-        "water": 32,
+        "water": 33,
         "livestock": 30,
         "survey": 26,
-        "scheme": 22,
-        "awareness": 27,
-        "relief": 21,
-        "livelihood": 10,
-        "community": 4
+        "scheme": 23,
+        "awareness": 28,
+        "relief": 22,
+        "livelihood": 11,
+        "community": 5
       }
     },
     {
@@ -356,17 +356,17 @@
     },
     {
       "name": "नांदेड",
-      "count": 65,
-      "workers": 724,
-      "villages": 3995,
+      "count": 68,
+      "workers": 759,
+      "villages": 4195,
       "verified": 0,
       "activities": {
-        "water": 45,
-        "livestock": 38,
-        "survey": 36,
-        "scheme": 18,
-        "awareness": 26,
-        "relief": 18,
+        "water": 47,
+        "livestock": 40,
+        "survey": 38,
+        "scheme": 19,
+        "awareness": 28,
+        "relief": 19,
         "livelihood": 7,
         "community": 2
       }
@@ -631,49 +631,45 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 311
+      "count": 315
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 259
+      "count": 263
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 254
+      "count": 258
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 127
+      "count": 131
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 261
+      "count": 267
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 162
+      "count": 165
     },
     {
       "key": "livelihood",
       "label": "शेती व उपजीविका",
-      "count": 74
+      "count": 76
     },
     {
       "key": "community",
       "label": "समुदाय व सामाजिक आधार",
-      "count": 53
+      "count": 56
     }
   ],
   "dates": [
-    {
-      "date": "2026-11-27",
-      "count": 6
-    },
     {
       "date": "2026-11-28",
       "count": 4
@@ -725,11 +721,15 @@
     {
       "date": "2026-12-12",
       "count": 17
+    },
+    {
+      "date": "2026-12-13",
+      "count": 7
     }
   ],
   "quality": {
-    "notYetVerified": 498,
-    "noMatchedCapacityCategory": 36,
-    "taggedCapacity": 462
+    "notYetVerified": 505,
+    "noMatchedCapacityCategory": 37,
+    "taggedCapacity": 468
   }
 }
