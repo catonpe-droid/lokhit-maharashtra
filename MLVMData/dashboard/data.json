@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-14 04:35:06",
+  "snapshotAt": "2026-12-14 16:08:51",
   "generatedOn": "2026-12-14",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 507,
+    "organizations": 510,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 7236,
-    "villages": 37896,
+    "workers": 7263,
+    "villages": 39424,
     "verified": 0
   },
   "districts": [
@@ -67,14 +67,14 @@
     },
     {
       "name": "छत्रपती संभाजीनगर",
-      "count": 56,
-      "workers": 889,
-      "villages": 8662,
+      "count": 57,
+      "workers": 899,
+      "villages": 10162,
       "verified": 0,
       "activities": {
         "water": 27,
         "livestock": 20,
-        "survey": 15,
+        "survey": 16,
         "scheme": 10,
         "awareness": 20,
         "relief": 11,
@@ -424,19 +424,19 @@
     },
     {
       "name": "परभणी",
-      "count": 14,
-      "workers": 218,
-      "villages": 2352,
+      "count": 16,
+      "workers": 235,
+      "villages": 2380,
       "verified": 0,
       "activities": {
-        "water": 9,
+        "water": 10,
         "livestock": 9,
         "survey": 8,
-        "scheme": 2,
-        "awareness": 5,
-        "relief": 7,
+        "scheme": 3,
+        "awareness": 6,
+        "relief": 8,
         "livelihood": 3,
-        "community": 2
+        "community": 3
       }
     },
     {
@@ -631,7 +631,7 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 316
+      "count": 317
     },
     {
       "key": "livestock",
@@ -641,22 +641,22 @@
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 260
+      "count": 261
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 131
+      "count": 132
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 268
+      "count": 269
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 165
+      "count": 166
     },
     {
       "key": "livelihood",
@@ -666,14 +666,10 @@
     {
       "key": "community",
       "label": "समुदाय व सामाजिक आधार",
-      "count": 56
+      "count": 57
     }
   ],
   "dates": [
-    {
-      "date": "2026-11-28",
-      "count": 4
-    },
     {
       "date": "2026-11-29",
       "count": 8
@@ -725,11 +721,15 @@
     {
       "date": "2026-12-13",
       "count": 9
+    },
+    {
+      "date": "2026-12-14",
+      "count": 3
     }
   ],
   "quality": {
-    "notYetVerified": 507,
-    "noMatchedCapacityCategory": 37,
-    "taggedCapacity": 470
+    "notYetVerified": 510,
+    "noMatchedCapacityCategory": 38,
+    "taggedCapacity": 472
   }
 }
