@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-14 12:54:04",
-  "count": 510,
+  "snapshotAt": "2026-12-15 13:24:01",
+  "count": 515,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -4591,6 +4591,51 @@
       "name": "महाराष्ट्र लोक विकास मंच",
       "taluka": "गंगापुर, छत्रपती संभाजीनगर",
       "registration": "",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00512",
+      "date": "2026-12-14 17:07:04",
+      "district": "नांदेड",
+      "name": "नॅशनल वेल्फेअर अँड कल्चरल सोसायटी नांदेड",
+      "taluka": "ता अर्धापूर जि नांदेड",
+      "registration": "महा 596/1994एफ4119ना",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00513",
+      "date": "2026-12-14 19:55:08",
+      "district": "यवतमाळ",
+      "name": "दीन बहुउद्देशीय संस्था झरि जमणी",
+      "taluka": "झरि जामानी",
+      "registration": "MH/571/2012",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00514",
+      "date": "2026-12-15 10:23:01",
+      "district": "बीड",
+      "name": "Health Care Community of Positive Peoples Ambajogai",
+      "taluka": "Beed",
+      "registration": "F-13858",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00515",
+      "date": "2026-12-15 12:33:43",
+      "district": "हिंगोली",
+      "name": "Yashvant bahu Uddeshiy sevabhavi savnatha matha tq.Aundha Nag.dist Hingoli 431705",
+      "taluka": "Aundha nagnath",
+      "registration": "F000 7879 HNG",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00516",
+      "date": "2026-12-15 13:24:01",
+      "district": "हिंगोली",
+      "name": "श्री पंचमुखी हनुमान बहुउदेशीय सेवाभावी संस्था, पुसेगाव",
+      "taluka": "सेनगाव",
+      "registration": "एफ-6944",
       "status": "प्राप्त"
     }
   ]
