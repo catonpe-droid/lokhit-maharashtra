@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-15 13:26:12",
-  "generatedOn": "2026-12-15",
+  "snapshotAt": "2026-12-16 08:51:18",
+  "generatedOn": "2026-12-16",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 515,
+    "organizations": 523,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 7328,
-    "villages": 39669,
+    "workers": 7449,
+    "villages": 41194,
     "verified": 0
   },
   "districts": [
@@ -67,36 +67,36 @@
     },
     {
       "name": "छत्रपती संभाजीनगर",
-      "count": 57,
-      "workers": 899,
-      "villages": 10162,
+      "count": 60,
+      "workers": 946,
+      "villages": 11559,
       "verified": 0,
       "activities": {
-        "water": 27,
-        "livestock": 20,
-        "survey": 16,
-        "scheme": 10,
-        "awareness": 20,
-        "relief": 11,
-        "livelihood": 5,
-        "community": 8
+        "water": 30,
+        "livestock": 22,
+        "survey": 17,
+        "scheme": 13,
+        "awareness": 23,
+        "relief": 13,
+        "livelihood": 7,
+        "community": 11
       }
     },
     {
       "name": "बीड",
-      "count": 34,
-      "workers": 652,
-      "villages": 2014,
+      "count": 35,
+      "workers": 663,
+      "villages": 2035,
       "verified": 0,
       "activities": {
         "water": 26,
-        "livestock": 22,
+        "livestock": 23,
         "survey": 18,
         "scheme": 12,
         "awareness": 20,
         "relief": 21,
         "livelihood": 7,
-        "community": 9
+        "community": 10
       }
     },
     {
@@ -424,17 +424,17 @@
     },
     {
       "name": "परभणी",
-      "count": 16,
-      "workers": 235,
-      "villages": 2380,
+      "count": 19,
+      "workers": 273,
+      "villages": 2462,
       "verified": 0,
       "activities": {
-        "water": 10,
-        "livestock": 9,
-        "survey": 8,
+        "water": 11,
+        "livestock": 10,
+        "survey": 10,
         "scheme": 3,
-        "awareness": 6,
-        "relief": 8,
+        "awareness": 8,
+        "relief": 9,
         "livelihood": 3,
         "community": 3
       }
@@ -543,9 +543,9 @@
     },
     {
       "name": "सोलापूर",
-      "count": 3,
-      "workers": 27,
-      "villages": 244,
+      "count": 4,
+      "workers": 52,
+      "villages": 269,
       "verified": 0,
       "activities": {
         "water": 3,
@@ -631,49 +631,45 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 321
+      "count": 325
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 265
+      "count": 269
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 263
+      "count": 266
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 133
+      "count": 136
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 271
+      "count": 276
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 167
+      "count": 170
     },
     {
       "key": "livelihood",
       "label": "शेती व उपजीविका",
-      "count": 77
+      "count": 79
     },
     {
       "key": "community",
       "label": "समुदाय व सामाजिक आधार",
-      "count": 58
+      "count": 62
     }
   ],
   "dates": [
-    {
-      "date": "2026-11-30",
-      "count": 3
-    },
     {
       "date": "2026-12-01",
       "count": 2
@@ -724,12 +720,16 @@
     },
     {
       "date": "2026-12-15",
-      "count": 3
+      "count": 10
+    },
+    {
+      "date": "2026-12-16",
+      "count": 1
     }
   ],
   "quality": {
-    "notYetVerified": 515,
-    "noMatchedCapacityCategory": 39,
-    "taggedCapacity": 476
+    "notYetVerified": 523,
+    "noMatchedCapacityCategory": 40,
+    "taggedCapacity": 483
   }
 }
