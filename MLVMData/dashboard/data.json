@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-17 20:54:49",
-  "generatedOn": "2026-12-17",
+  "snapshotAt": "2026-12-18 20:27:28",
+  "generatedOn": "2026-12-18",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 541,
+    "organizations": 543,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 7624,
-    "villages": 43517,
+    "workers": 8129,
+    "villages": 43537,
     "verified": 0
   },
   "districts": [
@@ -152,9 +152,9 @@
     },
     {
       "name": "धाराशिव",
-      "count": 70,
-      "workers": 713,
-      "villages": 4752,
+      "count": 71,
+      "workers": 1213,
+      "villages": 4762,
       "verified": 0,
       "activities": {
         "water": 42,
@@ -288,15 +288,15 @@
     },
     {
       "name": "लातूर",
-      "count": 49,
-      "workers": 569,
-      "villages": 4470,
+      "count": 50,
+      "workers": 574,
+      "villages": 4480,
       "verified": 0,
       "activities": {
-        "water": 33,
-        "livestock": 30,
+        "water": 34,
+        "livestock": 31,
         "survey": 26,
-        "scheme": 23,
+        "scheme": 24,
         "awareness": 28,
         "relief": 22,
         "livelihood": 11,
@@ -631,12 +631,12 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 336
+      "count": 337
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 281
+      "count": 282
     },
     {
       "key": "survey",
@@ -646,7 +646,7 @@
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 142
+      "count": 143
     },
     {
       "key": "awareness",
@@ -670,10 +670,6 @@
     }
   ],
   "dates": [
-    {
-      "date": "2026-12-04",
-      "count": 20
-    },
     {
       "date": "2026-12-05",
       "count": 42
@@ -725,11 +721,15 @@
     {
       "date": "2026-12-17",
       "count": 4
+    },
+    {
+      "date": "2026-12-18",
+      "count": 2
     }
   ],
   "quality": {
-    "notYetVerified": 541,
-    "noMatchedCapacityCategory": 42,
-    "taggedCapacity": 499
+    "notYetVerified": 543,
+    "noMatchedCapacityCategory": 43,
+    "taggedCapacity": 500
   }
 }
