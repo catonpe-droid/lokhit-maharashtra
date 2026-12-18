@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-17 18:55:19",
-  "count": 541,
+  "snapshotAt": "2026-12-18 14:18:45",
+  "count": 543,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -4870,6 +4870,24 @@
       "name": "आदर्श बहुउद्देशीय सामाजिक संस्था धनज खुर्द",
       "taluka": "Karanja Lad",
       "registration": "वाशिम/0000075",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00543",
+      "date": "2026-12-18 13:46:05",
+      "district": "लातूर",
+      "name": "जिजामाता सेवाभावी संस्था अहमदपूर",
+      "taluka": "अहमदपूर",
+      "registration": "माहिती नाही",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00544",
+      "date": "2026-12-18 14:18:45",
+      "district": "धाराशिव",
+      "name": "Mauli bahuuddeshiy samajik sanstha",
+      "taluka": "Tuljapur",
+      "registration": "0000188/2026",
       "status": "प्राप्त"
     }
   ]
