@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-19 12:32:46",
+  "snapshotAt": "2026-12-19 18:34:33",
   "generatedOn": "2026-12-19",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 544,
+    "organizations": 548,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 8141,
-    "villages": 43597,
+    "workers": 8200,
+    "villages": 43655,
     "verified": 0
   },
   "districts": [
@@ -67,16 +67,16 @@
     },
     {
       "name": "छत्रपती संभाजीनगर",
-      "count": 61,
-      "workers": 956,
-      "villages": 11574,
+      "count": 62,
+      "workers": 965,
+      "villages": 11579,
       "verified": 0,
       "activities": {
         "water": 31,
         "livestock": 23,
         "survey": 18,
         "scheme": 14,
-        "awareness": 24,
+        "awareness": 25,
         "relief": 14,
         "livelihood": 7,
         "community": 11
@@ -220,17 +220,17 @@
     },
     {
       "name": "हिंगोली",
-      "count": 34,
-      "workers": 401,
-      "villages": 1522,
+      "count": 37,
+      "workers": 451,
+      "villages": 1575,
       "verified": 0,
       "activities": {
-        "water": 26,
-        "livestock": 19,
-        "survey": 20,
-        "scheme": 12,
-        "awareness": 19,
-        "relief": 12,
+        "water": 27,
+        "livestock": 21,
+        "survey": 23,
+        "scheme": 13,
+        "awareness": 22,
+        "relief": 14,
         "livelihood": 10,
         "community": 6
       }
@@ -631,32 +631,32 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 337
+      "count": 338
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 282
+      "count": 284
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 278
+      "count": 281
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 143
+      "count": 144
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 285
+      "count": 289
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 173
+      "count": 175
     },
     {
       "key": "livelihood",
@@ -724,12 +724,12 @@
     },
     {
       "date": "2026-12-19",
-      "count": 1
+      "count": 5
     }
   ],
   "quality": {
-    "notYetVerified": 544,
+    "notYetVerified": 548,
     "noMatchedCapacityCategory": 44,
-    "taggedCapacity": 500
+    "taggedCapacity": 504
   }
 }
