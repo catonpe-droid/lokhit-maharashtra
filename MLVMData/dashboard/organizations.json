@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-18 14:18:45",
-  "count": 543,
+  "snapshotAt": "2026-12-19 15:54:30",
+  "count": 548,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -4888,6 +4888,51 @@
       "name": "Mauli bahuuddeshiy samajik sanstha",
       "taluka": "Tuljapur",
       "registration": "0000188/2026",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00545",
+      "date": "2026-12-19 11:25:43",
+      "district": "बुलढाणा",
+      "name": "महागीता बहुद्देशीय लोकशिक्षण व विकास संस्था, बुलढाणा",
+      "taluka": "Buldhana, Motala, Jamner, Mehakar, Khamgaon",
+      "registration": "महा / ६३५२ / २००१ (बुलढाणा)",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00546",
+      "date": "2026-12-19 13:12:23",
+      "district": "हिंगोली",
+      "name": "कृषीधन बहुउद्देशीय सेवाभावी संस्था हिंगोली",
+      "taluka": "आमचा गाव आमचा विकास , स्वच्छ भारत , नदी जोड यात्रा",
+      "registration": "F6683",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00547",
+      "date": "2026-12-19 13:34:30",
+      "district": "हिंगोली",
+      "name": "Krushidhan Bahuddeshiy sevabhavi sanstha Hingoli",
+      "taluka": "हिंगोली, कळमनूरी,औंढा नागनाथ",
+      "registration": "MH158/2016",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00548",
+      "date": "2026-12-19 15:43:38",
+      "district": "हिंगोली",
+      "name": "सिद्धार्थ बहुद्देशीय सेवाभावी संस्था कळमनुरी",
+      "taluka": "कळमनुरी",
+      "registration": "हिंगोली /0000077/2026",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00549",
+      "date": "2026-12-19 15:54:30",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "स्व राधाबाई खरात एकता सेवाभावी संस्था परभणी",
+      "taluka": "छत्रपती संभाजीनगर",
+      "registration": "MH/228",
       "status": "प्राप्त"
     }
   ]
