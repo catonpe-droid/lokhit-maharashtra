@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-18 20:27:28",
-  "generatedOn": "2026-12-18",
+  "snapshotAt": "2026-12-19 12:32:46",
+  "generatedOn": "2026-12-19",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 543,
+    "organizations": 544,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 8129,
-    "villages": 43537,
+    "workers": 8141,
+    "villages": 43597,
     "verified": 0
   },
   "districts": [
@@ -118,9 +118,9 @@
     },
     {
       "name": "बुलढाणा",
-      "count": 27,
-      "workers": 288,
-      "villages": 906,
+      "count": 28,
+      "workers": 300,
+      "villages": 966,
       "verified": 0,
       "activities": {
         "water": 23,
@@ -671,10 +671,6 @@
   ],
   "dates": [
     {
-      "date": "2026-12-05",
-      "count": 42
-    },
-    {
       "date": "2026-12-06",
       "count": 46
     },
@@ -725,11 +721,15 @@
     {
       "date": "2026-12-18",
       "count": 2
+    },
+    {
+      "date": "2026-12-19",
+      "count": 1
     }
   ],
   "quality": {
-    "notYetVerified": 543,
-    "noMatchedCapacityCategory": 43,
+    "notYetVerified": 544,
+    "noMatchedCapacityCategory": 44,
     "taggedCapacity": 500
   }
 }
