@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-20 12:56:41",
+  "snapshotAt": "2026-12-20 19:07:12",
   "generatedOn": "2026-12-20",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 550,
+    "organizations": 553,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 8216,
-    "villages": 43680,
+    "workers": 8286,
+    "villages": 44440,
     "verified": 0
   },
   "districts": [
@@ -67,19 +67,19 @@
     },
     {
       "name": "छत्रपती संभाजीनगर",
-      "count": 62,
-      "workers": 965,
-      "villages": 11579,
+      "count": 65,
+      "workers": 1035,
+      "villages": 12339,
       "verified": 0,
       "activities": {
         "water": 31,
         "livestock": 23,
         "survey": 18,
         "scheme": 14,
-        "awareness": 25,
-        "relief": 14,
+        "awareness": 26,
+        "relief": 15,
         "livelihood": 7,
-        "community": 11
+        "community": 13
       }
     },
     {
@@ -651,12 +651,12 @@
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 291
+      "count": 292
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 175
+      "count": 176
     },
     {
       "key": "livelihood",
@@ -666,7 +666,7 @@
     {
       "key": "community",
       "label": "समुदाय व सामाजिक आधार",
-      "count": 63
+      "count": 65
     }
   ],
   "dates": [
@@ -724,12 +724,12 @@
     },
     {
       "date": "2026-12-20",
-      "count": 2
+      "count": 5
     }
   ],
   "quality": {
-    "notYetVerified": 550,
+    "notYetVerified": 553,
     "noMatchedCapacityCategory": 44,
-    "taggedCapacity": 506
+    "taggedCapacity": 509
   }
 }
