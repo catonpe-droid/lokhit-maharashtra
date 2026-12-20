@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-19 18:34:33",
-  "generatedOn": "2026-12-19",
+  "snapshotAt": "2026-12-20 12:56:41",
+  "generatedOn": "2026-12-20",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 548,
+    "organizations": 550,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 8200,
-    "villages": 43655,
+    "workers": 8216,
+    "villages": 43680,
     "verified": 0
   },
   "districts": [
@@ -169,16 +169,16 @@
     },
     {
       "name": "धुळे",
-      "count": 3,
-      "workers": 112,
-      "villages": 127,
+      "count": 4,
+      "workers": 118,
+      "villages": 142,
       "verified": 0,
       "activities": {
-        "water": 1,
-        "livestock": 1,
+        "water": 2,
+        "livestock": 2,
         "survey": 3,
         "scheme": 2,
-        "awareness": 3,
+        "awareness": 4,
         "relief": 1,
         "livelihood": 0,
         "community": 0
@@ -356,16 +356,16 @@
     },
     {
       "name": "नांदेड",
-      "count": 75,
-      "workers": 817,
-      "villages": 4270,
+      "count": 76,
+      "workers": 827,
+      "villages": 4280,
       "verified": 0,
       "activities": {
         "water": 52,
-        "livestock": 46,
+        "livestock": 47,
         "survey": 42,
         "scheme": 22,
-        "awareness": 32,
+        "awareness": 33,
         "relief": 20,
         "livelihood": 8,
         "community": 2
@@ -631,12 +631,12 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 338
+      "count": 339
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 284
+      "count": 286
     },
     {
       "key": "survey",
@@ -651,7 +651,7 @@
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 289
+      "count": 291
     },
     {
       "key": "relief",
@@ -670,10 +670,6 @@
     }
   ],
   "dates": [
-    {
-      "date": "2026-12-06",
-      "count": 46
-    },
     {
       "date": "2026-12-07",
       "count": 48
@@ -725,11 +721,15 @@
     {
       "date": "2026-12-19",
       "count": 5
+    },
+    {
+      "date": "2026-12-20",
+      "count": 2
     }
   ],
   "quality": {
-    "notYetVerified": 548,
+    "notYetVerified": 550,
     "noMatchedCapacityCategory": 44,
-    "taggedCapacity": 504
+    "taggedCapacity": 506
   }
 }
