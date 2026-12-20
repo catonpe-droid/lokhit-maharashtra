@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-20 15:17:54",
-  "count": 552,
+  "snapshotAt": "2026-12-20 22:34:03",
+  "count": 555,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -4969,6 +4969,33 @@
       "name": "पवार फाउंडेशन",
       "taluka": "सिल्लोड",
       "registration": "",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00554",
+      "date": "2026-12-20 18:54:37",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "The Human Care Foundation",
+      "taluka": "Chhatrapati Sambhaji Nagar / Gangapur",
+      "registration": "F-0027319 (ARN)",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00555",
+      "date": "2026-12-20 20:57:17",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "Satyamev bahuuddeshiy sevabhavi sanstha",
+      "taluka": "Chh. Sambhajinagar",
+      "registration": "",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00556",
+      "date": "2026-12-20 22:34:03",
+      "district": "हिंगोली",
+      "name": "KAYADHU KRUSHI SAMRUDDHI FARMER PRODUCER COMPANY LTD.SENGAON DIST.HINGOLI",
+      "taluka": "SENGAON",
+      "registration": "U01113MH2022PTC375749",
       "status": "प्राप्त"
     }
   ]
