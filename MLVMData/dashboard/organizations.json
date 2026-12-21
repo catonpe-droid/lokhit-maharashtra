@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-20 22:34:03",
-  "count": 555,
+  "snapshotAt": "2026-12-21 11:31:12",
+  "count": 556,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -4996,6 +4996,15 @@
       "name": "KAYADHU KRUSHI SAMRUDDHI FARMER PRODUCER COMPANY LTD.SENGAON DIST.HINGOLI",
       "taluka": "SENGAON",
       "registration": "U01113MH2022PTC375749",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00557",
+      "date": "2026-12-21 11:31:12",
+      "district": "हिंगोली",
+      "name": "सावित्रीबाई फुले महिला सेवाभावी संस्था रांजाळा",
+      "taluka": "औंढा नागनाथ",
+      "registration": "महा387एफ7451",
       "status": "प्राप्त"
     }
   ]
