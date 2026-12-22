@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-22 14:17:09",
+  "snapshotAt": "2026-12-22 21:43:40",
   "generatedOn": "2026-12-22",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 573,
+    "organizations": 582,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 8677,
-    "villages": 44901,
+    "workers": 8793,
+    "villages": 45096,
     "verified": 0
   },
   "districts": [
@@ -67,13 +67,13 @@
     },
     {
       "name": "छत्रपती संभाजीनगर",
-      "count": 67,
-      "workers": 1049,
-      "villages": 12460,
+      "count": 68,
+      "workers": 1051,
+      "villages": 12465,
       "verified": 0,
       "activities": {
-        "water": 33,
-        "livestock": 25,
+        "water": 34,
+        "livestock": 26,
         "survey": 20,
         "scheme": 15,
         "awareness": 28,
@@ -288,13 +288,13 @@
     },
     {
       "name": "लातूर",
-      "count": 50,
-      "workers": 574,
-      "villages": 4480,
+      "count": 52,
+      "workers": 588,
+      "villages": 4530,
       "verified": 0,
       "activities": {
-        "water": 34,
-        "livestock": 31,
+        "water": 36,
+        "livestock": 33,
         "survey": 26,
         "scheme": 24,
         "awareness": 28,
@@ -356,17 +356,17 @@
     },
     {
       "name": "नांदेड",
-      "count": 79,
-      "workers": 860,
-      "villages": 4310,
+      "count": 83,
+      "workers": 890,
+      "villages": 4350,
       "verified": 0,
       "activities": {
-        "water": 53,
-        "livestock": 50,
-        "survey": 45,
-        "scheme": 24,
-        "awareness": 33,
-        "relief": 22,
+        "water": 54,
+        "livestock": 52,
+        "survey": 48,
+        "scheme": 28,
+        "awareness": 35,
+        "relief": 26,
         "livelihood": 8,
         "community": 2
       }
@@ -611,19 +611,19 @@
     },
     {
       "name": "यवतमाळ",
-      "count": 29,
-      "workers": 625,
-      "villages": 1553,
+      "count": 31,
+      "workers": 695,
+      "villages": 1653,
       "verified": 0,
       "activities": {
-        "water": 18,
-        "livestock": 10,
-        "survey": 17,
-        "scheme": 3,
-        "awareness": 15,
-        "relief": 6,
-        "livelihood": 3,
-        "community": 4
+        "water": 20,
+        "livestock": 12,
+        "survey": 18,
+        "scheme": 5,
+        "awareness": 16,
+        "relief": 7,
+        "livelihood": 4,
+        "community": 5
       }
     }
   ],
@@ -631,42 +631,42 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 355
+      "count": 361
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 302
+      "count": 309
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 294
+      "count": 298
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 152
+      "count": 158
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 300
+      "count": 303
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 184
+      "count": 189
     },
     {
       "key": "livelihood",
       "label": "शेती व उपजीविका",
-      "count": 87
+      "count": 88
     },
     {
       "key": "community",
       "label": "समुदाय व सामाजिक आधार",
-      "count": 68
+      "count": 69
     }
   ],
   "dates": [
@@ -724,12 +724,12 @@
     },
     {
       "date": "2026-12-22",
-      "count": 6
+      "count": 15
     }
   ],
   "quality": {
-    "notYetVerified": 573,
+    "notYetVerified": 582,
     "noMatchedCapacityCategory": 45,
-    "taggedCapacity": 528
+    "taggedCapacity": 537
   }
 }
