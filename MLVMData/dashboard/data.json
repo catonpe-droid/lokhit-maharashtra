@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-23 02:57:38",
+  "snapshotAt": "2026-12-23 13:16:15",
   "generatedOn": "2026-12-23",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 583,
+    "organizations": 585,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 8803,
-    "villages": 45136,
+    "workers": 8814,
+    "villages": 45151,
     "verified": 0
   },
   "districts": [
@@ -254,16 +254,16 @@
     },
     {
       "name": "जालना",
-      "count": 31,
-      "workers": 431,
-      "villages": 1236,
+      "count": 32,
+      "workers": 432,
+      "villages": 1241,
       "verified": 0,
       "activities": {
         "water": 22,
         "livestock": 16,
-        "survey": 14,
+        "survey": 15,
         "scheme": 8,
-        "awareness": 14,
+        "awareness": 15,
         "relief": 7,
         "livelihood": 7,
         "community": 4
@@ -356,9 +356,9 @@
     },
     {
       "name": "नांदेड",
-      "count": 83,
-      "workers": 890,
-      "villages": 4350,
+      "count": 84,
+      "workers": 900,
+      "villages": 4360,
       "verified": 0,
       "activities": {
         "water": 54,
@@ -641,7 +641,7 @@
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 298
+      "count": 299
     },
     {
       "key": "scheme",
@@ -651,7 +651,7 @@
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 304
+      "count": 305
     },
     {
       "key": "relief",
@@ -670,10 +670,6 @@
     }
   ],
   "dates": [
-    {
-      "date": "2026-12-09",
-      "count": 17
-    },
     {
       "date": "2026-12-10",
       "count": 10
@@ -725,11 +721,15 @@
     {
       "date": "2026-12-22",
       "count": 16
+    },
+    {
+      "date": "2026-12-23",
+      "count": 2
     }
   ],
   "quality": {
-    "notYetVerified": 583,
-    "noMatchedCapacityCategory": 45,
-    "taggedCapacity": 538
+    "notYetVerified": 585,
+    "noMatchedCapacityCategory": 46,
+    "taggedCapacity": 539
   }
 }
