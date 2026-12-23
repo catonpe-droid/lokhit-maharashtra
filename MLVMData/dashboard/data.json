@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-23 20:44:26",
-  "generatedOn": "2026-12-23",
+  "snapshotAt": "2026-12-24 02:12:16",
+  "generatedOn": "2026-12-24",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 586,
+    "organizations": 587,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 8824,
-    "villages": 45161,
+    "workers": 8844,
+    "villages": 45291,
     "verified": 0
   },
   "districts": [
@@ -84,19 +84,19 @@
     },
     {
       "name": "बीड",
-      "count": 40,
-      "workers": 716,
-      "villages": 2145,
+      "count": 41,
+      "workers": 736,
+      "villages": 2275,
       "verified": 0,
       "activities": {
-        "water": 30,
+        "water": 31,
         "livestock": 26,
         "survey": 21,
         "scheme": 12,
-        "awareness": 23,
-        "relief": 22,
+        "awareness": 24,
+        "relief": 23,
         "livelihood": 8,
-        "community": 10
+        "community": 11
       }
     },
     {
@@ -631,7 +631,7 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 362
+      "count": 363
     },
     {
       "key": "livestock",
@@ -651,12 +651,12 @@
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 306
+      "count": 307
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 189
+      "count": 190
     },
     {
       "key": "livelihood",
@@ -666,7 +666,7 @@
     {
       "key": "community",
       "label": "समुदाय व सामाजिक आधार",
-      "count": 69
+      "count": 70
     }
   ],
   "dates": [
@@ -724,12 +724,12 @@
     },
     {
       "date": "2026-12-23",
-      "count": 3
+      "count": 4
     }
   ],
   "quality": {
-    "notYetVerified": 586,
+    "notYetVerified": 587,
     "noMatchedCapacityCategory": 46,
-    "taggedCapacity": 540
+    "taggedCapacity": 541
   }
 }
