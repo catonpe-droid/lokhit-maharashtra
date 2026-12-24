@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-24 02:12:16",
+  "snapshotAt": "2026-12-24 12:18:34",
   "generatedOn": "2026-12-24",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 587,
+    "organizations": 588,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 8844,
-    "villages": 45291,
+    "workers": 8854,
+    "villages": 45301,
     "verified": 0
   },
   "districts": [
@@ -356,9 +356,9 @@
     },
     {
       "name": "नांदेड",
-      "count": 84,
-      "workers": 900,
-      "villages": 4360,
+      "count": 85,
+      "workers": 910,
+      "villages": 4370,
       "verified": 0,
       "activities": {
         "water": 54,
@@ -671,10 +671,6 @@
   ],
   "dates": [
     {
-      "date": "2026-12-10",
-      "count": 10
-    },
-    {
       "date": "2026-12-11",
       "count": 10
     },
@@ -725,11 +721,15 @@
     {
       "date": "2026-12-23",
       "count": 4
+    },
+    {
+      "date": "2026-12-24",
+      "count": 1
     }
   ],
   "quality": {
-    "notYetVerified": 587,
-    "noMatchedCapacityCategory": 46,
+    "notYetVerified": 588,
+    "noMatchedCapacityCategory": 47,
     "taggedCapacity": 541
   }
 }
