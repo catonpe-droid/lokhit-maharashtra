@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-23 20:58:51",
-  "count": 587,
+  "snapshotAt": "2026-12-24 10:20:13",
+  "count": 588,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -5284,6 +5284,15 @@
       "name": "शिवसुर्य सेवाभावी संस्था गेवराई तालुका गेवराई जिल्हा बीड",
       "taluka": "संपूर्ण बीड जिल्हा",
       "registration": "महा/1039/2011",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00589",
+      "date": "2026-12-24 10:20:13",
+      "district": "नांदेड",
+      "name": "Jai jijau pratishthan kiwala tq loha dist nanded",
+      "taluka": "Loha",
+      "registration": "",
       "status": "प्राप्त"
     }
   ]
