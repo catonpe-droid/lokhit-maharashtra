@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-24 10:20:13",
-  "count": 588,
+  "snapshotAt": "2026-12-24 22:27:18",
+  "count": 592,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -5293,6 +5293,42 @@
       "name": "Jai jijau pratishthan kiwala tq loha dist nanded",
       "taluka": "Loha",
       "registration": "",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00590",
+      "date": "2026-12-24 15:40:05",
+      "district": "परभणी",
+      "name": "लोक विकास केंद्र",
+      "taluka": "पाथरी",
+      "registration": "एफ 46/2004",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00591",
+      "date": "2026-12-24 20:26:15",
+      "district": "बीड",
+      "name": "जयकिसान कृषी विकास संस्था",
+      "taluka": "बीड तालुका",
+      "registration": "10197",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00592",
+      "date": "2026-12-24 20:41:50",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "साहित्य संस्कार प्रबोधिनी",
+      "taluka": "छत्रपती संभाजीनगर, फुलंब्री, खुलताबाद",
+      "registration": "एफ- 1400",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00593",
+      "date": "2026-12-24 22:27:18",
+      "district": "यवतमाळ",
+      "name": "नवी उमेद सोशल ऑर्गनायझेशन, पांढरकवडा",
+      "taluka": "केळापूर, झरी",
+      "registration": "F- 11546",
       "status": "प्राप्त"
     }
   ]
