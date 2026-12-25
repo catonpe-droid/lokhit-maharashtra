@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-25 13:34:43",
-  "count": 597,
+  "snapshotAt": "2026-12-25 21:27:14",
+  "count": 601,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -5374,6 +5374,42 @@
       "name": "राधाकृष्ण बहुउद्देशीय सेवाभावी संस्था नांदापुर",
       "taluka": "परभणी",
       "registration": "MH/25/2012 . F-12259",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00599",
+      "date": "2026-12-25 19:01:00",
+      "district": "लातूर",
+      "name": "ज्ञासागर मागासवर्गीय बहुदेशीय समाजसेवा संस्था लासोना",
+      "taluka": "देवणी, उदगीर",
+      "registration": "Maha/6930",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00600",
+      "date": "2026-12-25 19:48:04",
+      "district": "यवतमाळ",
+      "name": "Janhit B.G.V.Sanstha",
+      "taluka": "Pandharkawada",
+      "registration": "Mah/5156/98 Yavatmal",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00601",
+      "date": "2026-12-25 21:14:18",
+      "district": "परभणी",
+      "name": "जनकल्याण ग्रामीण व सामाजिक विकास संस्था, पिंपळा(लो.) ता.पूर्णा जि. परभणी",
+      "taluka": "पूर्णा, पिंपळा, खुजडा, निळा, गैर, कानडखेड, हटकर वाडी,",
+      "registration": "MH.८२१/२००६-F७८३४(PBN)",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00602",
+      "date": "2026-12-25 21:27:14",
+      "district": "यवतमाळ",
+      "name": "Shivakrupa Bahuuddeshiya sanstha Ukani Wani block",
+      "taluka": "Wani, Maregav,Zari jamni",
+      "registration": "MH/247/2009",
       "status": "प्राप्त"
     }
   ]
