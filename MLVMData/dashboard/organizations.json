@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-25 21:27:14",
-  "count": 601,
+  "snapshotAt": "2026-12-26 20:20:28",
+  "count": 602,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -5410,6 +5410,15 @@
       "name": "Shivakrupa Bahuuddeshiya sanstha Ukani Wani block",
       "taluka": "Wani, Maregav,Zari jamni",
       "registration": "MH/247/2009",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00603",
+      "date": "2026-12-26 20:20:28",
+      "district": "नांदेड",
+      "name": "संत सूर्य तुकाराम सेवाभावी संस्था, कोठाळा. ता. नायगाव (खै) जि. नांदेड",
+      "taluka": "कोठाळा ता. नायगाव (खै) जि. नांदेड",
+      "registration": "Nanded/0000426/2019",
       "status": "प्राप्त"
     }
   ]
