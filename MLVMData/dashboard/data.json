@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-27 14:37:46",
+  "snapshotAt": "2026-12-27 21:33:23",
   "generatedOn": "2026-12-27",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 606,
+    "organizations": 607,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 19081,
-    "villages": 55726,
+    "workers": 19091,
+    "villages": 55829,
     "verified": 0
   },
   "districts": [
@@ -254,13 +254,13 @@
     },
     {
       "name": "जालना",
-      "count": 32,
-      "workers": 432,
-      "villages": 1241,
+      "count": 33,
+      "workers": 442,
+      "villages": 1344,
       "verified": 0,
       "activities": {
-        "water": 22,
-        "livestock": 16,
+        "water": 23,
+        "livestock": 17,
         "survey": 15,
         "scheme": 8,
         "awareness": 15,
@@ -631,12 +631,12 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 378
+      "count": 379
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 323
+      "count": 324
     },
     {
       "key": "survey",
@@ -724,12 +724,12 @@
     },
     {
       "date": "2026-12-27",
-      "count": 3
+      "count": 4
     }
   ],
   "quality": {
-    "notYetVerified": 606,
+    "notYetVerified": 607,
     "noMatchedCapacityCategory": 48,
-    "taggedCapacity": 558
+    "taggedCapacity": 559
   }
 }
