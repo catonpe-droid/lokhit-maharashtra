@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-27 19:56:59",
-  "count": 607,
+  "snapshotAt": "2026-12-28 11:26:49",
+  "count": 608,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -5464,6 +5464,15 @@
       "name": "दक्ष जनविकास केंद्र",
       "taluka": "जाफ्राबाद",
       "registration": "",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00609",
+      "date": "2026-12-28 11:26:49",
+      "district": "धाराशिव",
+      "name": "क्रांतिकारी महिला सामाजिक संस्था",
+      "taluka": "उमरगा",
+      "registration": "F 10456",
       "status": "प्राप्त"
     }
   ]
