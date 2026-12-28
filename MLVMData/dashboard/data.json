@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-28 11:40:06",
+  "snapshotAt": "2026-12-28 21:55:44",
   "generatedOn": "2026-12-28",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 608,
+    "organizations": 610,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 19093,
-    "villages": 55849,
+    "workers": 19118,
+    "villages": 55869,
     "verified": 0
   },
   "districts": [
@@ -356,16 +356,16 @@
     },
     {
       "name": "नांदेड",
-      "count": 88,
-      "workers": 957,
-      "villages": 4427,
+      "count": 90,
+      "workers": 982,
+      "villages": 4447,
       "verified": 0,
       "activities": {
-        "water": 57,
-        "livestock": 55,
-        "survey": 50,
-        "scheme": 29,
-        "awareness": 37,
+        "water": 59,
+        "livestock": 56,
+        "survey": 51,
+        "scheme": 30,
+        "awareness": 38,
         "relief": 26,
         "livelihood": 9,
         "community": 3
@@ -631,27 +631,27 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 379
+      "count": 381
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 325
+      "count": 326
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 310
+      "count": 311
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 165
+      "count": 166
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 316
+      "count": 317
     },
     {
       "key": "relief",
@@ -724,12 +724,12 @@
     },
     {
       "date": "2026-12-28",
-      "count": 1
+      "count": 3
     }
   ],
   "quality": {
-    "notYetVerified": 608,
+    "notYetVerified": 610,
     "noMatchedCapacityCategory": 48,
-    "taggedCapacity": 560
+    "taggedCapacity": 562
   }
 }
