@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-27 21:33:23",
-  "generatedOn": "2026-12-27",
+  "snapshotAt": "2026-12-28 11:40:06",
+  "generatedOn": "2026-12-28",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 607,
+    "organizations": 608,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 19091,
-    "villages": 55829,
+    "workers": 19093,
+    "villages": 55849,
     "verified": 0
   },
   "districts": [
@@ -152,14 +152,14 @@
     },
     {
       "name": "धाराशिव",
-      "count": 73,
-      "workers": 1248,
-      "villages": 4797,
+      "count": 74,
+      "workers": 1250,
+      "villages": 4817,
       "verified": 0,
       "activities": {
         "water": 44,
-        "livestock": 51,
-        "survey": 40,
+        "livestock": 52,
+        "survey": 41,
         "scheme": 14,
         "awareness": 32,
         "relief": 23,
@@ -636,12 +636,12 @@
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 324
+      "count": 325
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 309
+      "count": 310
     },
     {
       "key": "scheme",
@@ -670,10 +670,6 @@
     }
   ],
   "dates": [
-    {
-      "date": "2026-12-14",
-      "count": 5
-    },
     {
       "date": "2026-12-15",
       "count": 10
@@ -725,11 +721,15 @@
     {
       "date": "2026-12-27",
       "count": 4
+    },
+    {
+      "date": "2026-12-28",
+      "count": 1
     }
   ],
   "quality": {
-    "notYetVerified": 607,
+    "notYetVerified": 608,
     "noMatchedCapacityCategory": 48,
-    "taggedCapacity": 559
+    "taggedCapacity": 560
   }
 }
