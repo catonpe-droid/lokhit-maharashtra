@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-28 21:55:44",
-  "generatedOn": "2026-12-28",
+  "snapshotAt": "2026-12-29 13:10:27",
+  "generatedOn": "2026-12-29",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 610,
+    "organizations": 612,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 19118,
-    "villages": 55869,
+    "workers": 19138,
+    "villages": 59875,
     "verified": 0
   },
   "districts": [
@@ -254,16 +254,16 @@
     },
     {
       "name": "जालना",
-      "count": 33,
-      "workers": 442,
-      "villages": 1344,
+      "count": 34,
+      "workers": 452,
+      "villages": 5344,
       "verified": 0,
       "activities": {
-        "water": 23,
-        "livestock": 17,
+        "water": 24,
+        "livestock": 18,
         "survey": 15,
         "scheme": 8,
-        "awareness": 15,
+        "awareness": 16,
         "relief": 7,
         "livelihood": 7,
         "community": 4
@@ -424,17 +424,17 @@
     },
     {
       "name": "परभणी",
-      "count": 26,
-      "workers": 476,
-      "villages": 2607,
+      "count": 27,
+      "workers": 486,
+      "villages": 2613,
       "verified": 0,
       "activities": {
-        "water": 16,
-        "livestock": 17,
-        "survey": 14,
-        "scheme": 6,
-        "awareness": 11,
-        "relief": 11,
+        "water": 17,
+        "livestock": 18,
+        "survey": 15,
+        "scheme": 7,
+        "awareness": 12,
+        "relief": 12,
         "livelihood": 7,
         "community": 4
       }
@@ -631,32 +631,32 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 381
+      "count": 383
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 326
+      "count": 328
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 311
+      "count": 312
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 166
+      "count": 167
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 317
+      "count": 319
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 195
+      "count": 196
     },
     {
       "key": "livelihood",
@@ -670,10 +670,6 @@
     }
   ],
   "dates": [
-    {
-      "date": "2026-12-15",
-      "count": 10
-    },
     {
       "date": "2026-12-16",
       "count": 15
@@ -725,11 +721,15 @@
     {
       "date": "2026-12-28",
       "count": 3
+    },
+    {
+      "date": "2026-12-29",
+      "count": 2
     }
   ],
   "quality": {
-    "notYetVerified": 610,
+    "notYetVerified": 612,
     "noMatchedCapacityCategory": 48,
-    "taggedCapacity": 562
+    "taggedCapacity": 564
   }
 }
