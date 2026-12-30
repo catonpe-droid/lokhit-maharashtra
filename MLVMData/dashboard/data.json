@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-29 21:27:07",
-  "generatedOn": "2026-12-29",
+  "snapshotAt": "2026-12-30 22:47:19",
+  "generatedOn": "2026-12-30",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 615,
+    "organizations": 616,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 19159,
-    "villages": 59912,
+    "workers": 19166,
+    "villages": 59977,
     "verified": 0
   },
   "districts": [
@@ -84,17 +84,17 @@
     },
     {
       "name": "बीड",
-      "count": 44,
-      "workers": 760,
-      "villages": 2357,
+      "count": 45,
+      "workers": 767,
+      "villages": 2422,
       "verified": 0,
       "activities": {
-        "water": 34,
-        "livestock": 27,
+        "water": 35,
+        "livestock": 28,
         "survey": 21,
         "scheme": 12,
-        "awareness": 25,
-        "relief": 24,
+        "awareness": 26,
+        "relief": 25,
         "livelihood": 9,
         "community": 11
       }
@@ -631,12 +631,12 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 386
+      "count": 387
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 329
+      "count": 330
     },
     {
       "key": "survey",
@@ -651,12 +651,12 @@
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 321
+      "count": 322
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 196
+      "count": 197
     },
     {
       "key": "livelihood",
@@ -670,10 +670,6 @@
     }
   ],
   "dates": [
-    {
-      "date": "2026-12-16",
-      "count": 15
-    },
     {
       "date": "2026-12-17",
       "count": 4
@@ -725,11 +721,15 @@
     {
       "date": "2026-12-29",
       "count": 5
+    },
+    {
+      "date": "2026-12-30",
+      "count": 1
     }
   ],
   "quality": {
-    "notYetVerified": 615,
+    "notYetVerified": 616,
     "noMatchedCapacityCategory": 48,
-    "taggedCapacity": 567
+    "taggedCapacity": 568
   }
 }
