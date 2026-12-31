@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-30 15:30:07",
-  "count": 616,
+  "snapshotAt": "2026-12-31 13:59:51",
+  "count": 617,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -5545,6 +5545,15 @@
       "name": "आदर्श सेवाभावी संस्था,शिरूरघाट ता.केज जि.बीड",
       "taluka": "धाराशिव (कळंब,तुळजापूर),बीड (केज,धारूर)",
       "registration": "महा/९५९/९६ ,एफ-३५४३ (बीड)",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-26-00618",
+      "date": "2026-12-31 13:59:51",
+      "district": "हिंगोली",
+      "name": "Omkareshwar vamshada V Krida Mandal Umra",
+      "taluka": "Sen Gaon Hingoli",
+      "registration": "F4680",
       "status": "प्राप्त"
     }
   ]
