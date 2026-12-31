@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-30 22:47:19",
-  "generatedOn": "2026-12-30",
+  "snapshotAt": "2026-12-31 16:08:38",
+  "generatedOn": "2026-12-31",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 616,
+    "organizations": 617,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 19166,
-    "villages": 59977,
+    "workers": 19171,
+    "villages": 59982,
     "verified": 0
   },
   "districts": [
@@ -220,9 +220,9 @@
     },
     {
       "name": "हिंगोली",
-      "count": 42,
-      "workers": 657,
-      "villages": 1743,
+      "count": 43,
+      "workers": 662,
+      "villages": 1748,
       "verified": 0,
       "activities": {
         "water": 32,
@@ -671,10 +671,6 @@
   ],
   "dates": [
     {
-      "date": "2026-12-17",
-      "count": 4
-    },
-    {
       "date": "2026-12-18",
       "count": 2
     },
@@ -725,11 +721,15 @@
     {
       "date": "2026-12-30",
       "count": 1
+    },
+    {
+      "date": "2026-12-31",
+      "count": 1
     }
   ],
   "quality": {
-    "notYetVerified": 616,
-    "noMatchedCapacityCategory": 48,
+    "notYetVerified": 617,
+    "noMatchedCapacityCategory": 49,
     "taggedCapacity": 568
   }
 }
