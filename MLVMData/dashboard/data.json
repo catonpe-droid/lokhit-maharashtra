@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-31 16:08:38",
-  "generatedOn": "2026-12-31",
+  "snapshotAt": "2027-01-01 17:24:18",
+  "generatedOn": "2027-01-01",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 617,
+    "organizations": 623,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 19171,
-    "villages": 59982,
+    "workers": 19199,
+    "villages": 60032,
     "verified": 0
   },
   "districts": [
@@ -67,9 +67,9 @@
     },
     {
       "name": "छत्रपती संभाजीनगर",
-      "count": 71,
-      "workers": 1088,
-      "villages": 12530,
+      "count": 72,
+      "workers": 1090,
+      "villages": 12540,
       "verified": 0,
       "activities": {
         "water": 36,
@@ -356,17 +356,17 @@
     },
     {
       "name": "नांदेड",
-      "count": 91,
-      "workers": 984,
-      "villages": 4449,
+      "count": 96,
+      "workers": 1010,
+      "villages": 4489,
       "verified": 0,
       "activities": {
-        "water": 60,
-        "livestock": 57,
-        "survey": 52,
-        "scheme": 31,
-        "awareness": 39,
-        "relief": 26,
+        "water": 61,
+        "livestock": 60,
+        "survey": 56,
+        "scheme": 33,
+        "awareness": 40,
+        "relief": 29,
         "livelihood": 10,
         "community": 3
       }
@@ -631,32 +631,32 @@
     {
       "key": "water",
       "label": "जलसंधारण व पाणी",
-      "count": 387
+      "count": 388
     },
     {
       "key": "livestock",
       "label": "चारा व पशुधन",
-      "count": 330
+      "count": 333
     },
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 313
+      "count": 317
     },
     {
       "key": "scheme",
       "label": "शासकीय योजना व समन्वय",
-      "count": 168
+      "count": 170
     },
     {
       "key": "awareness",
       "label": "जनजागृती व प्रशिक्षण",
-      "count": 322
+      "count": 323
     },
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 197
+      "count": 200
     },
     {
       "key": "livelihood",
@@ -670,10 +670,6 @@
     }
   ],
   "dates": [
-    {
-      "date": "2026-12-18",
-      "count": 2
-    },
     {
       "date": "2026-12-19",
       "count": 5
@@ -725,11 +721,15 @@
     {
       "date": "2026-12-31",
       "count": 1
+    },
+    {
+      "date": "2027-01-01",
+      "count": 6
     }
   ],
   "quality": {
-    "notYetVerified": 617,
-    "noMatchedCapacityCategory": 49,
-    "taggedCapacity": 568
+    "notYetVerified": 623,
+    "noMatchedCapacityCategory": 50,
+    "taggedCapacity": 573
   }
 }
