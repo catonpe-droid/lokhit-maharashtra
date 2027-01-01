@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2027-01-01 17:24:18",
-  "generatedOn": "2027-01-01",
+  "snapshotAt": "2027-01-02 00:36:51",
+  "generatedOn": "2027-01-02",
   "live": false,
   "sourceMode": "published_csv",
   "source": "महाराष्ट्र लोक विकास मंच — प्राप्त संस्था नोंदणी (स्वयंघोषित माहिती)",
   "totals": {
-    "organizations": 623,
+    "organizations": 624,
     "districtsWithRegistrations": 32,
     "districtsTotal": 36,
-    "workers": 19199,
-    "villages": 60032,
+    "workers": 19204,
+    "villages": 60042,
     "verified": 0
   },
   "districts": [
@@ -356,17 +356,17 @@
     },
     {
       "name": "नांदेड",
-      "count": 96,
-      "workers": 1010,
-      "villages": 4489,
+      "count": 97,
+      "workers": 1015,
+      "villages": 4499,
       "verified": 0,
       "activities": {
         "water": 61,
         "livestock": 60,
-        "survey": 56,
+        "survey": 57,
         "scheme": 33,
         "awareness": 40,
-        "relief": 29,
+        "relief": 30,
         "livelihood": 10,
         "community": 3
       }
@@ -641,7 +641,7 @@
     {
       "key": "survey",
       "label": "सर्वेक्षण व लाभार्थी",
-      "count": 317
+      "count": 318
     },
     {
       "key": "scheme",
@@ -656,7 +656,7 @@
     {
       "key": "relief",
       "label": "मदत व साहित्य वितरण",
-      "count": 200
+      "count": 201
     },
     {
       "key": "livelihood",
@@ -724,12 +724,12 @@
     },
     {
       "date": "2027-01-01",
-      "count": 6
+      "count": 7
     }
   ],
   "quality": {
-    "notYetVerified": 623,
+    "notYetVerified": 624,
     "noMatchedCapacityCategory": 50,
-    "taggedCapacity": 573
+    "taggedCapacity": 574
   }
 }
