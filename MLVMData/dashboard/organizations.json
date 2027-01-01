@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2027-01-01 12:41:05",
-  "count": 622,
+  "snapshotAt": "2027-01-01 17:40:20",
+  "count": 624,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -5599,6 +5599,24 @@
       "name": "विद्याविकास बहुउदेशीय सेवाभावी संस्था",
       "taluka": "उमरी",
       "registration": "MH-350 F--16663",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-27-00624",
+      "date": "2027-01-01 16:05:20",
+      "district": "छत्रपती संभाजीनगर",
+      "name": "Darapan foundation",
+      "taluka": "Gangapur",
+      "registration": "महा 6I_2023",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-27-00625",
+      "date": "2027-01-01 17:40:20",
+      "district": "नांदेड",
+      "name": "भीम जनकल्याण फौंडेशन हातानी",
+      "taluka": "उमरी",
+      "registration": "MH 157/2017 F--22591",
       "status": "प्राप्त"
     }
   ]
