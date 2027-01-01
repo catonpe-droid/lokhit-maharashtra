@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "snapshotAt": "2026-12-31 13:59:51",
-  "count": 617,
+  "snapshotAt": "2027-01-01 12:41:05",
+  "count": 622,
   "organizations": [
     {
       "id": "MLVM-26-00001",
@@ -5554,6 +5554,51 @@
       "name": "Omkareshwar vamshada V Krida Mandal Umra",
       "taluka": "Sen Gaon Hingoli",
       "registration": "F4680",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-27-00619",
+      "date": "2027-01-01 09:53:14",
+      "district": "नांदेड",
+      "name": "गीतांजली महिला मंडळ",
+      "taluka": "धर्माबाद",
+      "registration": "MH-7822/2002",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-27-00620",
+      "date": "2027-01-01 12:16:05",
+      "district": "नांदेड",
+      "name": "समता प्रतिष्ठान उमरी",
+      "taluka": "धर्माबाद",
+      "registration": "MH-702 f 13049.नांदेड",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-27-00621",
+      "date": "2027-01-01 12:25:51",
+      "district": "नांदेड",
+      "name": "इंदिरा एडुकेशन संस्था उमरी",
+      "taluka": "उमरी",
+      "registration": "MH-80 F - 2407",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-27-00622",
+      "date": "2027-01-01 12:32:32",
+      "district": "नांदेड",
+      "name": "भारतचंद्र बहुउदेशीय सेवाभावी संस्था व सामाजिक संस्था हातानी",
+      "taluka": "उमरी",
+      "registration": "MH-631 f 12077.नांदेड",
+      "status": "प्राप्त"
+    },
+    {
+      "id": "MLVM-27-00623",
+      "date": "2027-01-01 12:41:05",
+      "district": "नांदेड",
+      "name": "विद्याविकास बहुउदेशीय सेवाभावी संस्था",
+      "taluka": "उमरी",
+      "registration": "MH-350 F--16663",
       "status": "प्राप्त"
     }
   ]
